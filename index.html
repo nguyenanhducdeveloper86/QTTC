@@ -1,0 +1,1366 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cẩm nang ôn tập Quản trị tài chính KET307 đủ 7 chương, công thức, thuật ngữ, trắc nghiệm và bài toán có lời giải.">
+  <title>KET307 | Cẩm nang Quản trị tài chính</title>
+  <script>document.documentElement.classList.add('js')</script>
+  <style>
+    :root {
+      --color-just-black:#0e100f;
+      --color-surface-cream:#fffce1;
+      --color-surface-50:#7c7c6f;
+      --color-surface-25:#42433d;
+      --color-off-black:#191919;
+      --color-shockingly-green:#0ae448;
+      --gradient-shockingly-green:linear-gradient(114.41deg,#0ae448 20.74%,#abff84 65.5%);
+      --color-light-green:#abff84;
+      --color-orangey:#ff8709;
+      --color-pink:#fec5fb;
+      --color-lilac:#9d95ff;
+      --color-blue:#00bae2;
+      --color-core-green:#dfffd1;
+      --font-mori:"DM Sans","Avenir Next","Segoe UI",sans-serif;
+      --page-max-width:1280px;
+      --section-gap:80px;
+      --card-padding:24px;
+      --radius-cards:8px;
+      --radius-buttons:100px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:88px;color-scheme:dark}
+    body{margin:0;background:var(--color-just-black);color:var(--color-surface-cream);font-family:var(--font-mori);font-size:18px;line-height:1.55;letter-spacing:-.01em}
+    body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:20;opacity:.15;background-image:radial-gradient(rgb(255 252 225/.17) .6px,transparent .6px);background-size:7px 7px}
+    a{color:inherit;text-decoration:none}
+    button,input{font:inherit}
+    button{color:inherit}
+    ::selection{background:var(--color-light-green);color:var(--color-just-black)}
+    .announcement{padding:10px 20px;text-align:center;font-size:14px;border-bottom:1px solid var(--color-surface-25)}
+    .announcement strong{color:var(--color-shockingly-green)}
+    .topbar{position:sticky;top:0;z-index:10;background:rgb(14 16 15/.93);backdrop-filter:blur(14px);border-bottom:1px solid var(--color-surface-25)}
+    .nav{max-width:var(--page-max-width);height:68px;margin:auto;padding:0 24px;display:flex;align-items:center;gap:14px;white-space:nowrap;overflow-x:auto;scrollbar-width:none}
+    .nav::-webkit-scrollbar{display:none}
+    .brand{font-weight:600;margin-right:auto;color:var(--color-light-green)}
+    .nav a{font-size:15px;padding:10px 2px;color:var(--color-surface-50);transition:color .2s ease}
+    .nav a:hover,.nav a:focus-visible,.nav a.active{color:var(--color-surface-cream)}
+    main{overflow:hidden}
+    .container{width:min(calc(100% - 48px),var(--page-max-width));margin-inline:auto}
+    .hero{position:relative;min-height:calc(100dvh - 109px);padding:72px 0 54px;display:grid;align-content:space-between}
+    .eyebrow{font-size:16px;margin:0 0 20px;color:var(--color-surface-cream)}
+    .display{position:relative;z-index:1;margin:0;max-width:1200px;font-size:clamp(68px,16vw,224px);font-weight:600;line-height:.86;letter-spacing:-.045em}
+    .display .accent{color:var(--color-light-green)}
+    .hero-bottom{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(260px,.7fr);gap:48px;align-items:end}
+    .hero-copy{max-width:730px;font-size:clamp(20px,2vw,28px);line-height:1.35}
+    .hero-meta{font-size:15px;color:var(--color-surface-50)}
+    .organic{position:absolute;right:-4vw;top:18%;width:min(39vw,520px);aspect-ratio:1;border-radius:44% 56% 63% 37% / 55% 42% 58% 45%;background:radial-gradient(circle at 25% 20%,var(--color-pink),transparent 28%),radial-gradient(circle at 65% 60%,var(--color-blue),transparent 42%),linear-gradient(145deg,var(--color-lilac),var(--color-orangey));filter:saturate(.9);opacity:.82;transform:rotate(-12deg)}
+    .organic::after{content:"";position:absolute;inset:18%;border-radius:inherit;background:var(--color-just-black);opacity:.34}
+    .pill,.quiz-actions button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:13px 22px;border:1px solid var(--color-surface-cream);border-radius:var(--radius-buttons);background:transparent;color:var(--color-surface-cream);font-weight:600;cursor:pointer;transition:opacity .2s ease,transform .2s ease}
+    .pill:hover,.quiz-actions button:hover{opacity:.78}
+    .pill:active,.quiz-actions button:active{transform:translateY(1px)}
+    .pill.primary{border:2px solid transparent;background:linear-gradient(var(--color-just-black),var(--color-just-black)) padding-box,var(--gradient-shockingly-green) border-box}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .section{padding:var(--section-gap) 0;border-top:1px solid var(--color-surface-25)}
+    .section-head{max-width:920px;margin-bottom:44px}
+    .section-head h2{margin:0;font-size:clamp(46px,7vw,101px);font-weight:600;line-height:.98;letter-spacing:-.035em}
+    .section-head p{max-width:760px;margin:22px 0 0;color:var(--color-surface-50);font-size:20px}
+    .chapter-label{margin:0 0 16px;font-size:23px}
+    .ch1{--chapter:var(--color-shockingly-green)}
+    .ch2{--chapter:var(--color-orangey)}
+    .ch3{--chapter:var(--color-pink)}
+    .ch4{--chapter:var(--color-lilac)}
+    .ch5{--chapter:var(--color-blue)}
+    .ch6{--chapter:var(--color-orangey)}
+    .ch7{--chapter:var(--color-light-green)}
+    .chapter-label,.term strong,.formula strong,.chapter a{color:var(--chapter,var(--color-light-green))}
+    .learning-path{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:start}
+    .lead{font-size:clamp(25px,3vw,40px);line-height:1.25;margin:0}
+    .muted{color:var(--color-surface-50)}
+    .hairline-list{margin:0;padding:0;list-style:none;border-top:1px solid var(--color-surface-25)}
+    .hairline-list li{display:grid;grid-template-columns:140px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid var(--color-surface-25)}
+    .hairline-list b{color:var(--chapter,var(--color-light-green))}
+    .search-wrap{margin:36px 0 0}
+    .search-wrap label{display:block;font-size:14px;color:var(--color-surface-50);margin-bottom:8px}
+    #search{width:100%;padding:15px 22px;border:1px solid var(--color-surface-cream);border-radius:var(--radius-buttons);background:transparent;color:var(--color-surface-cream);outline:none}
+    #search:focus{border-color:var(--color-light-green)}
+    #search::placeholder{color:var(--color-surface-50)}
+    .search-status{min-height:24px;margin-top:9px;font-size:14px;color:var(--color-surface-50)}
+    .topic-block{display:grid;grid-template-columns:minmax(220px,.34fr) minmax(0,.66fr);gap:48px;padding:46px 0;border-top:1px solid var(--color-surface-25)}
+    .topic-block:first-of-type{border-top:0;padding-top:0}
+    .topic-block h3{position:sticky;top:94px;align-self:start;margin:0;font-size:clamp(30px,4vw,48px);line-height:1.05;letter-spacing:-.025em}
+    .content h4{font-size:25px;margin:38px 0 12px}
+    .content,.formula,.table-wrap,.quiz-item,.problem{min-width:0}
+    .content h4:first-child{margin-top:0}
+    .content p{max-width:78ch}
+    .content ul,.content ol{padding-left:24px}
+    .content li+li{margin-top:8px}
+    .terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0}
+    .term{padding:20px;background:var(--color-off-black);border-radius:var(--radius-cards)}
+    .term p{margin:8px 0 0;color:var(--color-surface-50);font-size:16px}
+    .formula{margin:20px 0;padding:20px 24px;border-left:3px solid var(--chapter,var(--color-light-green));background:var(--color-off-black);border-radius:0 var(--radius-cards) var(--radius-cards) 0;overflow-x:auto}
+    .equation{font-size:clamp(20px,2vw,28px);font-weight:600;white-space:nowrap}
+    .formula p{margin:8px 0 0;color:var(--color-surface-50);font-size:15px}
+    .example{margin:28px 0;padding:24px;border:1px solid var(--color-surface-25);border-radius:var(--radius-cards)}
+    .example h4{margin:0 0 12px;color:var(--chapter,var(--color-light-green))}
+    .steps{counter-reset:step;margin:16px 0 0;padding:0;list-style:none}
+    .steps li{position:relative;padding-left:42px;margin:13px 0}
+    .steps li::before{counter-increment:step;content:counter(step);position:absolute;left:0;top:1px;width:27px;height:27px;border:1px solid var(--chapter,var(--color-light-green));border-radius:50%;display:grid;place-items:center;font-size:13px;color:var(--chapter,var(--color-light-green))}
+    .callout{margin:24px 0;padding:20px 24px;border-radius:var(--radius-cards);background:linear-gradient(100deg,rgb(10 228 72/.12),rgb(0 186 226/.07))}
+    .callout.warning{background:linear-gradient(100deg,rgb(255 135 9/.14),rgb(254 197 251/.06))}
+    table{width:100%;border-collapse:collapse;margin:22px 0;font-size:16px}
+    th,td{text-align:left;vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--color-surface-25)}
+    th{color:var(--chapter,var(--color-light-green));font-weight:600}
+    .table-wrap{overflow-x:auto}
+    details{border-bottom:1px solid var(--color-surface-25);padding:15px 0}
+    summary{cursor:pointer;font-weight:600;color:var(--color-surface-cream)}
+    details[open] summary{color:var(--chapter,var(--color-light-green))}
+    .formula-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .formula-grid .formula{margin:0}
+    .glossary{columns:2;column-gap:36px}
+    .glossary details{break-inside:avoid}
+    .quiz-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .quiz-item{margin:0;padding:22px;border:1px solid var(--color-surface-25);border-radius:var(--radius-cards)}
+    .quiz-item.correct{border-color:var(--color-shockingly-green)}
+    .quiz-item.wrong{border-color:var(--color-orangey)}
+    .quiz-item legend{font-weight:600;padding:0 6px}
+    .quiz-item label{display:block;margin:10px 0;color:var(--color-surface-50);cursor:pointer}
+    .quiz-item input{accent-color:var(--color-shockingly-green);margin-right:8px}
+    .feedback{min-height:24px;margin:12px 0 0;font-size:15px}
+    .correct .feedback{color:var(--color-shockingly-green)}
+    .wrong .feedback{color:var(--color-orangey)}
+    .quiz-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:24px}
+    #score{font-size:24px;font-weight:600;color:var(--color-light-green)}
+    .practice{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .problem{padding:24px;background:var(--color-off-black);border-radius:var(--radius-cards)}
+    .problem h3{margin:0 0 12px;font-size:25px}
+    .problem details{margin-top:12px}
+    .correction{padding:18px 0;border-bottom:1px solid var(--color-surface-25)}
+    .correction b{color:var(--color-orangey)}
+    .source-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:0;list-style:none}
+    .source-list li{padding:18px;background:var(--color-off-black);border-radius:var(--radius-cards);overflow-wrap:anywhere}
+    footer{padding:72px 0;background:var(--color-off-black);border-top:1px solid var(--color-surface-25)}
+    footer h2{font-size:clamp(42px,8vw,88px);line-height:1;margin:0 0 24px}
+    .reveal{opacity:1;transform:none}
+    .hidden-by-search{display:none!important}
+    :focus-visible{outline:2px solid var(--color-light-green);outline-offset:4px}
+    @media (prefers-reduced-motion:no-preference){
+      .organic{animation:morph 12s ease-in-out infinite alternate}
+      .js .reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
+      .js .reveal.visible{opacity:1;transform:none}
+      @keyframes morph{to{border-radius:60% 40% 36% 64% / 45% 63% 37% 55%;transform:rotate(6deg) translateY(20px)}}
+    }
+    @media (max-width:820px){
+      body{font-size:17px}
+      .announcement{padding:8px 16px;font-size:12px}
+      .nav{height:60px;padding:0 16px;gap:12px}
+      .container{width:min(calc(100% - 32px),var(--page-max-width))}
+      .hero{min-height:auto;padding:50px 0 64px;gap:90px}
+      .display{font-size:clamp(62px,20vw,132px)}
+      .organic{width:68vw;right:-25vw;top:24%;opacity:.54}
+      .section{padding:64px 0}
+      .section-head{margin-bottom:34px}
+      .section-head h2{font-size:clamp(40px,13vw,64px)}
+      .section-head p{font-size:18px}
+      .hero-bottom,.learning-path,.topic-block{grid-template-columns:1fr}
+      .topic-block{gap:24px}
+      .topic-block h3{position:static}
+      .terms,.formula-grid,.quiz-grid,.practice,.source-list{grid-template-columns:1fr}
+      .term,.formula,.example,.quiz-item,.problem{padding:18px}
+      .glossary{columns:1}
+      .hairline-list li{grid-template-columns:100px 1fr}
+      table{font-size:15px}
+    }
+    @media print{
+      body{background:#fff;color:#111;font-size:11pt}
+      body::before,.topbar,.announcement,.organic,.hero-actions,.search-wrap,.quiz-actions{display:none}
+      .hero{min-height:auto}.section{padding:32px 0}.term,.formula,.problem,.source-list li{background:#f4f4f4;color:#111}
+      .muted,.content p,.term p,.formula p{color:#444}.topic-block h3{position:static}
+      details>*{display:block}details summary{color:#111}
+    }
+  </style>
+</head>
+<body>
+  <div class="announcement">Cẩm nang được tổng hợp từ <strong>225 slide + 2 PDF + bộ đề tham khảo</strong>. Công thức và đáp án đã được tính lại.</div>
+  <header class="topbar">
+    <nav class="nav" aria-label="Điều hướng chính">
+      <a class="brand" href="#top">KET307</a>
+      <a href="#map">Bản đồ học</a>
+      <a href="#formulas">Công thức</a>
+      <a href="#chuong-1">Chương 1</a>
+      <a href="#chuong-2">Chương 2</a>
+      <a href="#chuong-3">Chương 3</a>
+      <a href="#chuong-4">Chương 4</a>
+      <a href="#chuong-5">Chương 5</a>
+      <a href="#chuong-6">Chương 6</a>
+      <a href="#chuong-7">Chương 7</a>
+      <a href="#dinh-gia">Định giá</a>
+      <a href="#quiz">Trắc nghiệm</a>
+      <a href="#problems">Bài toán</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div>
+        <p class="eyebrow">{ Quản trị tài chính doanh nghiệp }</p>
+        <h1 class="display">Hiểu tiền.<br><span class="accent">Ra quyết định.</span></h1>
+        <div class="organic" aria-hidden="true"></div>
+      </div>
+      <div class="hero-bottom">
+        <div>
+          <p class="hero-copy">Cẩm nang từ nền tảng đến định giá, phân tích tài chính và dòng tiền dự án, kèm bài luyện.</p>
+          <div class="hero-actions">
+            <a class="pill primary" href="#map">Bắt đầu học</a>
+            <a class="pill" href="#quiz">Làm trắc nghiệm</a>
+          </div>
+        </div>
+          <p class="hero-meta">Phạm vi: 7 chương ôn thi<br>Chuyên đề bổ sung: định giá tài sản tài chính<br>Ngôn ngữ: tiếng Việt, thuật ngữ Anh-Việt</p>
+      </div>
+    </section>
+
+    <section class="section reveal" id="map">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">{ Bản đồ học tập }</p>
+          <h2>Học theo dòng ra quyết định.</h2>
+          <p>Bảy chương và một chuyên đề liên kết theo một logic: đặt mục tiêu, đọc số liệu, đo hiệu quả, quy đổi tiền, định lượng rủi ro, thẩm định dự án và xây dòng tiền.</p>
+        </div>
+        <div class="learning-path">
+          <p class="lead">Giá trị doanh nghiệp tăng khi quyết định tạo ra dòng tiền sau thuế đủ lớn, đúng thời điểm và tương xứng với rủi ro.</p>
+          <ol class="hairline-list">
+            <li class="ch1"><b>Chương 1</b><span>Mục tiêu, loại hình, agency</span></li>
+            <li class="ch2"><b>Chương 2</b><span>BCTC, NOWC, FCF, EVA, MVA</span></li>
+            <li class="ch3"><b>Chương 3</b><span>Tỷ số và DuPont</span></li>
+            <li class="ch4"><b>Chương 4</b><span>Giá trị thời gian của tiền</span></li>
+            <li class="ch5"><b>Chương 5</b><span>Rủi ro, beta, CAPM</span></li>
+            <li class="ch6"><b>Chương 6</b><span>NPV, IRR, MIRR, PI, payback</span></li>
+            <li class="ch7"><b>Chương 7</b><span>Dòng tiền dự án</span></li>
+            <li class="ch3"><b>Chuyên đề</b><span>Định giá trái phiếu, cổ phiếu</span></li>
+          </ol>
+        </div>
+        <div class="search-wrap">
+          <label for="search">Tra nhanh thuật ngữ, công thức hoặc ví dụ</label>
+          <input id="search" type="search" placeholder="Ví dụ: EAR, chi phí chìm, ROE, Gordon..." autocomplete="off">
+          <div class="search-status" id="search-status" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section searchable reveal" id="formulas">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">{ Công thức cốt lõi }</p>
+          <h2>Một trang để tra nhanh.</h2>
+          <p>Quy ước: PV là giá trị hiện tại, FV là giá trị tương lai, CF là dòng tiền đều, k là tỷ lệ chiết khấu mỗi kỳ, n là số kỳ.</p>
+        </div>
+        <div class="formula-grid">
+          <div class="formula ch2"><strong>Một khoản tiền</strong><div class="equation">FV = PV(1+k)<sup>n</sup></div><p>PV = FV/(1+k)<sup>n</sup></p></div>
+          <div class="formula ch2"><strong>Niên kim cuối kỳ</strong><div class="equation">PVA = CF[1-(1+k)<sup>-n</sup>]/k</div><p>FVA = CF[(1+k)<sup>n</sup>-1]/k</p></div>
+          <div class="formula ch2"><strong>Niên kim đầu kỳ</strong><div class="equation">PVAD = PVA(1+k)</div><p>FVAD = FVA(1+k)</p></div>
+          <div class="formula ch2"><strong>Ghép lãi</strong><div class="equation">EAR = (1+APR/m)<sup>m</sup>-1</div><p>m là số lần ghép lãi trong năm.</p></div>
+          <div class="formula ch3"><strong>Trái phiếu coupon</strong><div class="equation">P = C.PVFA(k,n) + F.PVF(k,n)</div><p>C là coupon mỗi kỳ, F là mệnh giá.</p></div>
+          <div class="formula ch3"><strong>Gordon</strong><div class="equation">P<sub>0</sub> = D<sub>1</sub>/(k-g)</div><p>Điều kiện bắt buộc: k &gt; g.</p></div>
+          <div class="formula ch4"><strong>DuPont</strong><div class="equation">ROE = ROS x Vòng quay TS x Đòn bẩy</div><p>= (LN ròng/DT) x (DT/TS) x (TS/VCSH)</p></div>
+          <div class="formula ch5"><strong>Dòng tiền hoạt động</strong><div class="equation">OCF = EBIT(1-T) + Khấu hao</div><p>Nếu VLĐR thay đổi: FCF = OCF - CapEx - ΔVLĐR.</p></div>
+          <div class="formula ch5"><strong>Thanh lý sau thuế</strong><div class="equation">CF = S - (S-BV)T</div><p>S là giá bán, BV là giá trị sổ sách.</p></div>
+          <div class="formula"><strong>NPV mở rộng</strong><div class="equation">NPV = Σ CF<sub>t</sub>/(1+k)<sup>t</sup></div><p>Chấp nhận dự án độc lập khi NPV &gt; 0.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section searchable chapter ch1 reveal" id="chuong-1">
+      <div class="container">
+        <div class="section-head">
+          <p class="chapter-label">Chương 1</p>
+          <h2>Tổng quan quản trị tài chính.</h2>
+          <p>Câu hỏi trung tâm: doanh nghiệp nên huy động, đầu tư và quản lý tiền như thế nào để tối đa hóa giá trị dài hạn?</p>
+        </div>
+
+        <article class="topic-block">
+          <h3>Khái niệm nền</h3>
+          <div class="content">
+            <div class="terms">
+              <div class="term"><strong>Tài chính (Finance)</strong><p>Nghiên cứu cách chủ thể huy động, phân bổ và sử dụng vốn theo thời gian, có tính đến rủi ro.</p></div>
+              <div class="term"><strong>Tài chính doanh nghiệp (Corporate finance)</strong><p>Quá trình tạo lập, phân phối và sử dụng các quỹ tiền tệ trong doanh nghiệp.</p></div>
+              <div class="term"><strong>Quản trị tài chính</strong><p>Lựa chọn và tổ chức thực hiện các quyết định tài chính để đạt mục tiêu doanh nghiệp.</p></div>
+              <div class="term"><strong>CFO</strong><p>Giám đốc tài chính, người chuyển chiến lược thành kế hoạch vốn, ngân sách, kiểm soát và quyết định tài chính.</p></div>
+            </div>
+            <h4>Mục tiêu cao nhất</h4>
+            <p>Tối đa hóa giá trị thị trường của vốn chủ sở hữu hiện hữu, thường được quan sát qua giá cổ phiếu và tổng giá trị vốn hóa. Mục tiêu này tốt hơn tối đa hóa lợi nhuận kế toán vì có xét thời điểm nhận tiền, rủi ro và triển vọng dài hạn.</p>
+            <div class="formula"><strong>Giá trị thị trường vốn cổ phần</strong><div class="equation">Giá cổ phiếu x Số cổ phiếu đang lưu hành</div></div>
+            <div class="callout warning"><strong>Đừng nhầm:</strong> tăng lợi nhuận năm nay bằng cách cắt bảo dưỡng hay đào tạo có thể làm giảm dòng tiền và giá trị doanh nghiệp trong tương lai.</div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Ba quyết định</h3>
+          <div class="content">
+            <div class="terms">
+              <div class="term"><strong>Quyết định đầu tư</strong><p>Chọn tài sản hoặc dự án mà doanh nghiệp sẽ bỏ vốn. Ví dụ: xây nhà máy, mua máy, mua cổ phần.</p></div>
+              <div class="term"><strong>Quyết định tài trợ</strong><p>Chọn nguồn vốn: nợ, vốn chủ sở hữu hay lợi nhuận giữ lại; đồng thời chọn kỳ hạn và chi phí vốn.</p></div>
+              <div class="term"><strong>Quản trị vốn lưu động</strong><p>Quản lý tiền, tồn kho, phải thu, phải trả và nguồn vốn ngắn hạn để hoạt động hằng ngày không bị đứt dòng tiền.</p></div>
+              <div class="term"><strong>Quyết định phân phối</strong><p>Trong thực tế còn có quyết định cổ tức và lợi nhuận giữ lại, gắn với tài trợ và kỳ vọng cổ đông.</p></div>
+            </div>
+            <p>Ba quyết định không tách rời. Một dự án tốt vẫn có thể thất bại nếu tài trợ sai kỳ hạn hoặc thiếu vốn lưu động để vận hành.</p>
+            <h4>Loại hình doanh nghiệp và tác động tài chính</h4>
+            <div class="table-wrap"><table><thead><tr><th>Loại hình</th><th>Điểm mạnh</th><th>Điểm cần nhớ</th></tr></thead><tbody>
+              <tr><td>Doanh nghiệp tư nhân</td><td>Dễ thành lập, chủ sở hữu kiểm soát trực tiếp</td><td>Chủ thường chịu trách nhiệm vô hạn và khó huy động vốn lớn.</td></tr>
+              <tr><td>Công ty hợp danh</td><td>Kết hợp vốn và chuyên môn của nhiều thành viên</td><td>Thành viên hợp danh thường chịu trách nhiệm cao; xung đột giữa thành viên có thể phát sinh.</td></tr>
+              <tr><td>Công ty cổ phần</td><td>Trách nhiệm hữu hạn, đời sống liên tục, dễ huy động vốn quy mô lớn</td><td>Tách sở hữu và quản lý làm phát sinh agency problem; có nhiều yêu cầu công bố và quản trị.</td></tr>
+            </tbody></table></div>
+            <p>CFO cần kiến thức tài chính, kế toán, chiến lược và pháp luật; đồng thời cần kỹ năng phân tích, giải quyết vấn đề, lãnh đạo, giao tiếp và đạo đức nghề nghiệp.</p>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Bảy nguyên tắc</h3>
+          <div class="content">
+            <ol>
+              <li><strong>Đánh đổi rủi ro và lợi nhuận:</strong> rủi ro cao chỉ đáng nhận nếu lợi nhuận kỳ vọng đủ cao.</li>
+              <li><strong>Giá trị thời gian của tiền:</strong> một đồng hôm nay đáng giá hơn một đồng tương lai vì có thể đầu tư sinh lời, có lạm phát và rủi ro.</li>
+              <li><strong>Tác động của thuế:</strong> so sánh dòng tiền sau thuế; khấu hao và lãi vay có thể tạo lá chắn thuế.</li>
+              <li><strong>Tiền mặt quan trọng:</strong> lợi nhuận kế toán không đồng nghĩa tiền sẵn có. Doanh nghiệp có lãi vẫn có thể mất khả năng thanh toán.</li>
+              <li><strong>Đầu tư trên cơ sở sinh lời:</strong> vốn có chi phí cơ hội, nên tài sản phải tạo lợi ích đủ bù chi phí vốn.</li>
+              <li><strong>Thị trường hiệu quả:</strong> giá chứng khoán có xu hướng phản ánh thông tin sẵn có; khó kiếm lời bền vững chỉ bằng thông tin công khai.</li>
+              <li><strong>Gắn kết lợi ích:</strong> thiết kế giám sát và thù lao để nhà quản lý hành động gần với lợi ích dài hạn của chủ sở hữu.</li>
+            </ol>
+            <div class="example">
+              <h4>Ví dụ: lá chắn thuế từ lãi vay</h4>
+              <p>Dự án cần 2.000 triệu đồng. Nếu vay 1.000 triệu với lãi suất 10%, chi phí lãi là 100 triệu. Thuế suất 28%.</p>
+              <ol class="steps">
+                <li>Lãi vay làm giảm thu nhập chịu thuế 100 triệu.</li>
+                <li>Thuế tiết kiệm = 100 x 28% = <strong>28 triệu đồng</strong>.</li>
+                <li>Lá chắn thuế không biến nợ thành miễn phí. Nợ vẫn làm tăng nghĩa vụ cố định và rủi ro tài chính.</li>
+              </ol>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Agency problem</h3>
+          <div class="content">
+            <p><strong>Vấn đề đại diện</strong> xuất hiện khi quyền sở hữu tách khỏi quyền quản lý. Nhà quản lý có thể ưu tiên lương, đặc quyền, quy mô hay lợi nhuận ngắn hạn, trong khi cổ đông muốn giá trị dài hạn.</p>
+            <h4>Cơ chế giảm xung đột</h4>
+            <ul>
+              <li>Thù lao gắn với kết quả dài hạn, cổ phiếu hoặc quyền chọn có điều kiện.</li>
+              <li>Hội đồng quản trị, kiểm toán, công bố thông tin và nhà đầu tư tổ chức giám sát.</li>
+              <li>Nguy cơ bị thay thế hoặc bị thâu tóm tạo kỷ luật thị trường.</li>
+              <li>Nợ có thể hạn chế tiền tự do bị dùng tùy tiện, nhưng quá nhiều nợ tạo rủi ro khác.</li>
+            </ul>
+            <div class="callout"><strong>Case Michael Eisner:</strong> hợp đồng Disney kết hợp lương cố định, thưởng theo lợi nhuận vượt ngưỡng và quyền chọn cổ phiếu. Khi tài sản cổ đông tăng mạnh, tài sản gắn với công ty của CEO tăng mạnh hơn. Bài học không phải trả lương càng cao càng tốt, mà là mức nhạy của thù lao với kết quả dài hạn phải đủ lớn và có cả chiều thưởng lẫn chiều mất.</div>
+            <h4>Mục tiêu xã hội</h4>
+            <p>Bảo vệ môi trường, an toàn lao động, bình đẳng và phát triển nhân viên không nhất thiết đối lập với giá trị doanh nghiệp. Khi giảm rủi ro pháp lý, tăng uy tín và năng suất dài hạn, các mục tiêu này có thể hỗ trợ giá trị.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section searchable chapter ch2 reveal" id="chuong-2">
+      <div class="container">
+        <div class="section-head">
+          <p class="chapter-label">Chương 2</p>
+          <h2>Báo cáo tài chính và tạo giá trị.</h2>
+          <p>Chương này nối lợi nhuận kế toán với tiền thật: đọc bốn báo cáo, xác định vốn hoạt động, dòng tiền tự do và giá trị kinh tế gia tăng.</p>
+        </div>
+
+        <article class="topic-block">
+          <h3>Bốn báo cáo tài chính</h3>
+          <div class="content">
+            <p><strong>Báo cáo tài chính (BCTC)</strong> là hệ thống thông tin tổng hợp về tài sản, nguồn vốn, kết quả kinh doanh và dòng tiền. Công ty mẹ hoặc tập đoàn còn phải lập BCTC hợp nhất để trình bày toàn bộ nhóm như một thực thể kinh tế.</p>
+            <div class="table-wrap"><table><thead><tr><th>Báo cáo</th><th>Tính chất thời gian</th><th>Nội dung chính</th></tr></thead><tbody>
+              <tr><td>Bảng cân đối kế toán</td><td>Tại một thời điểm</td><td>Tài sản hiện có và nguồn hình thành: nợ phải trả, vốn chủ sở hữu.</td></tr>
+              <tr><td>Báo cáo kết quả kinh doanh</td><td>Trong một kỳ</td><td>Doanh thu, chi phí, EBIT, lãi vay, thuế và lợi nhuận ròng.</td></tr>
+              <tr><td>Báo cáo lưu chuyển tiền tệ</td><td>Trong một kỳ</td><td>Tiền từ hoạt động kinh doanh, đầu tư và tài trợ.</td></tr>
+              <tr><td>Thuyết minh BCTC</td><td>Bổ sung cho cả kỳ và cuối kỳ</td><td>Chính sách kế toán, khấu hao, tỷ giá, chi tiết khoản mục và rủi ro.</td></tr>
+            </tbody></table></div>
+            <div class="formula"><strong>Phương trình kế toán</strong><div class="equation">Tổng tài sản = Nợ phải trả + Vốn chủ sở hữu</div><p>Hai bên luôn cân bằng vì mọi tài sản đều được tài trợ bởi chủ nợ hoặc chủ sở hữu.</p></div>
+            <div class="callout"><strong>Ảnh chụp và bộ phim:</strong> bảng cân đối là ảnh chụp cuối ngày; kết quả kinh doanh và lưu chuyển tiền tệ là bộ phim về những gì đã diễn ra trong kỳ.</div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Từ doanh thu đến lợi nhuận</h3>
+          <div class="content">
+            <div class="formula"><div class="equation">Doanh thu thuần = Doanh thu gộp - Các khoản giảm trừ</div></div>
+            <div class="formula"><div class="equation">Lợi nhuận gộp = Doanh thu thuần - Giá vốn hàng bán</div></div>
+            <div class="formula"><div class="equation">EBIT = Lợi nhuận gộp + Doanh thu HĐTC - Chi phí HĐTC không gồm lãi vay - Chi phí BH - Chi phí QLDN</div></div>
+            <div class="formula"><div class="equation">EBT = EBIT - Chi phí lãi vay &nbsp; | &nbsp; LN ròng = EBT - Thuế</div></div>
+            <p><strong>EBIT</strong> tách hiệu quả hoạt động khỏi quyết định tài trợ. <strong>EBT</strong> đã phản ánh chi phí lãi vay. <strong>Lợi nhuận ròng</strong> là phần sau lãi và thuế dành cho cổ đông, trước khi chia cổ tức.</p>
+            <h4>Lợi nhuận giữ lại và cổ tức</h4>
+            <div class="formula"><div class="equation">LNGL cuối kỳ = LNGL đầu kỳ + LN ròng - Cổ tức</div></div>
+            <div class="example"><h4>Ví dụ cổ tức</h4><p>LNGL đầu năm 445.000; thu nhập ròng 135.000; LNGL cuối năm 475.000.</p><p class="equation">Cổ tức = 445.000 + 135.000 - 475.000 = 105.000</p><p>Cổ tức là dòng phân phối cho cổ đông, không phải chi phí hoạt động trên báo cáo kết quả kinh doanh.</p></div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Dòng tiền khác lợi nhuận</h3>
+          <div class="content">
+            <p>Báo cáo lưu chuyển tiền tệ giải thích tiền đầu kỳ biến thành tiền cuối kỳ như thế nào. Ba nhóm dòng tiền trả lời ba câu hỏi khác nhau.</p>
+            <div class="terms">
+              <div class="term"><strong>Hoạt động kinh doanh (CFO)</strong><p>Tiền từ bán hàng, trả nhà cung cấp, nhân viên, thuế và hoạt động cốt lõi.</p></div>
+              <div class="term"><strong>Hoạt động đầu tư (CFI)</strong><p>Mua bán TSCĐ, khoản đầu tư dài hạn và cho vay.</p></div>
+              <div class="term"><strong>Hoạt động tài trợ (CFF)</strong><p>Vay, trả nợ gốc, phát hành hoặc mua lại cổ phiếu, trả cổ tức.</p></div>
+              <div class="term"><strong>Khấu hao</strong><p>Chi phí kế toán không chi tiền trong kỳ; được cộng lại khi chuyển lợi nhuận sang dòng tiền theo phương pháp gián tiếp.</p></div>
+            </div>
+            <div class="table-wrap"><table><thead><tr><th>Giao dịch, các yếu tố khác không đổi</th><th>Tác động tiền</th><th>Giải thích</th></tr></thead><tbody>
+              <tr><td>Phát hành cổ phiếu mới</td><td>Tăng</td><td>Dòng tiền tài trợ vào.</td></tr>
+              <tr><td>Mua lại cổ phiếu</td><td>Giảm</td><td>Dòng tiền tài trợ ra.</td></tr>
+              <tr><td>Trả cổ tức tiền mặt</td><td>Giảm</td><td>Phân phối tiền cho cổ đông.</td></tr>
+              <tr><td>Nới lỏng tín dụng bán hàng</td><td>Thường giảm ngắn hạn</td><td>Phải thu tăng, tiền thu chậm hơn.</td></tr>
+              <tr><td>Mua TSCĐ bằng tiền</td><td>Giảm</td><td>Dòng tiền đầu tư ra, không trừ toàn bộ ngay khỏi lợi nhuận.</td></tr>
+            </tbody></table></div>
+            <div class="callout warning"><strong>Doanh nghiệp có lãi vẫn có thể thiếu tiền</strong> nếu bán chịu quá nhiều, tồn kho tăng mạnh, trả nợ lớn hoặc đầu tư TSCĐ nhanh hơn khả năng tạo tiền.</div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Giá trị sổ sách và thị trường</h3>
+          <div class="content">
+            <div class="terms">
+              <div class="term"><strong>Giá trị sổ sách</strong><p>Giá trị theo kế toán dựa trên giao dịch lịch sử và chính sách ghi nhận.</p></div>
+              <div class="term"><strong>Giá trị thị trường</strong><p>Giá mà nhà đầu tư sẵn sàng giao dịch dựa trên dòng tiền, rủi ro và kỳ vọng tương lai.</p></div>
+            </div>
+            <div class="formula"><div class="equation">BVPS = VCSH cổ đông thường / Số cổ phiếu lưu hành</div><p>Chênh lệch thị trường và sổ sách mỗi cổ phiếu = Giá thị trường - BVPS.</p></div>
+            <div class="example"><h4>Ví dụ giá trị mỗi cổ phiếu</h4><p>VCSH thường 5.125.000; 520.000 cổ phiếu; giá thị trường 27,50.</p><ol class="steps"><li>BVPS = 5.125.000/520.000 = 9,8558.</li><li>Chênh lệch = 27,50 - 9,8558 = <strong>17,64</strong>.</li></ol><p>Chênh lệch phản ánh kỳ vọng, tài sản vô hình và khả năng sinh lời, không tự động chứng minh cổ phiếu đang đắt.</p></div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>NWC và NOWC</h3>
+          <div class="content">
+            <p><strong>Vốn lưu động ròng (NWC/VLĐR)</strong> đo chênh lệch toàn bộ tài sản ngắn hạn và nợ ngắn hạn. <strong>Vốn lưu động hoạt động ròng (NOWC)</strong> chỉ giữ các khoản phục vụ hoạt động và loại nguồn tài trợ chịu lãi.</p>
+            <div class="formula"><strong>NWC</strong><div class="equation">NWC = Tài sản ngắn hạn - Nợ ngắn hạn</div></div>
+            <div class="formula"><strong>NOWC</strong><div class="equation">NOWC = TSNH hoạt động - Nợ NH hoạt động không chịu lãi</div><p>TSNH hoạt động thường gồm tiền cần cho hoạt động, phải thu, tồn kho. Nợ hoạt động gồm phải trả nhà cung cấp và chi phí phải trả. Vay ngân hàng ngắn hạn là nguồn tài trợ chịu lãi nên loại khỏi nợ hoạt động.</p></div>
+            <div class="example"><h4>Ví dụ NOWC từ bộ đề</h4><p>TSNH 2.500; phải trả nhà cung cấp 975; vay ngắn hạn ngân hàng 600; phải trả người lao động và thuế 250.</p><ol class="steps"><li>Nợ hoạt động không chịu lãi = 975 + 250 = 1.225.</li><li>Không trừ vay ngân hàng 600 khi tính NOWC.</li><li>NOWC = 2.500 - 1.225 = <strong>1.275</strong>.</li></ol></div>
+            <p>Tăng NOWC thường là dòng tiền ra vì doanh nghiệp phải tài trợ thêm tồn kho hoặc phải thu. Giảm NOWC giải phóng tiền, nhưng giảm quá mức có thể làm thiếu hàng hoặc mất khách.</p>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>NOPAT và FCF</h3>
+          <div class="content">
+            <div class="formula"><strong>Lợi nhuận hoạt động sau thuế</strong><div class="equation">NOPAT = EBIT(1-T)</div><p>NOPAT giả định hoạt động được đánh giá độc lập với cách tài trợ.</p></div>
+            <div class="formula"><strong>Dòng tiền tự do</strong><div class="equation">FCF = NOPAT + Khấu hao - CapEx - ΔNOWC</div><p>Nếu đề cho "đầu tư ròng vào TSCĐ và NOWC", có thể trừ trực tiếp tổng đầu tư ròng đó theo định nghĩa đề.</p></div>
+            <div class="example"><h4>Ví dụ FCF</h4><p>EBIT 3,0 triệu; khấu hao 1,2 triệu; thuế 40%; đầu tư ròng vào TSCĐ và NOWC 0,6 triệu.</p><ol class="steps"><li>NOPAT = 3,0(1-40%) = 1,8 triệu.</li><li>FCF = 1,8 + 1,2 - 0,6 = <strong>2,4 triệu</strong>.</li></ol></div>
+            <div class="callout"><strong>FCF dương không luôn tốt, FCF âm không luôn xấu.</strong> Công ty tăng trưởng có thể FCF âm do đầu tư lớn. Cần xem đầu tư có tạo lợi nhuận vượt chi phí vốn hay không.</div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>EVA và MVA</h3>
+          <div class="content">
+            <div class="terms">
+              <div class="term"><strong>EVA</strong><p>Giá trị kinh tế gia tăng trong một kỳ sau khi trừ chi phí cơ hội của toàn bộ vốn hoạt động.</p></div>
+              <div class="term"><strong>MVA</strong><p>Phần giá trị thị trường vượt vốn mà nhà đầu tư đã cung cấp, phản ánh giá trị hiện tại của EVA kỳ vọng.</p></div>
+            </div>
+            <div class="formula"><div class="equation">EVA = NOPAT - WACC x Vốn hoạt động đầu kỳ</div></div>
+            <div class="formula"><div class="equation">MVA = Giá trị thị trường doanh nghiệp - Tổng vốn nhà đầu tư cung cấp</div></div>
+            <div class="example"><h4>Ví dụ tạo giá trị</h4><p>NOPAT 360; vốn hoạt động 2.500; WACC 12%; giá trị thị trường doanh nghiệp 3.000.</p><ol class="steps"><li>Chi phí vốn = 2.500 x 12% = 300.</li><li>EVA = 360 - 300 = <strong>60</strong>, doanh nghiệp tạo giá trị trong kỳ.</li><li>MVA = 3.000 - 2.500 = <strong>500</strong>, thị trường kỳ vọng giá trị tạo ra trong tương lai.</li></ol></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section searchable chapter ch3 reveal" id="chuong-3">
+      <div class="container">
+        <div class="section-head">
+          <p class="chapter-label">Chương 3</p>
+          <h2>Phân tích tỷ số tài chính.</h2>
+          <p>Tỷ số biến số liệu kế toán thành câu hỏi quản trị: có trả được nợ, sử dụng tài sản tốt, dùng nợ an toàn và tạo đủ lợi nhuận hay không?</p>
+        </div>
+
+        <article class="topic-block">
+          <h3>Cách phân tích đúng</h3>
+          <div class="content">
+            <div class="terms">
+              <div class="term"><strong>So sánh thời gian</strong><p>So doanh nghiệp với chính nó qua nhiều kỳ để tìm xu hướng và điểm gãy.</p></div>
+              <div class="term"><strong>So sánh không gian</strong><p>So với đối thủ, trung vị ngành hoặc chuẩn hợp lý.</p></div>
+              <div class="term"><strong>Common-size</strong><p>Bảng CĐKT lấy tổng tài sản = 100%; KQKD lấy doanh thu = 100%.</p></div>
+              <div class="term"><strong>Phân tích nguyên nhân</strong><p>Không dừng ở tỷ số tăng giảm; truy tới giá bán, sản lượng, tồn kho, tín dụng, chi phí và vốn.</p></div>
+            </div>
+            <p>Nhà quản trị quan tâm hiệu quả và kiểm soát; cổ đông quan tâm sinh lời và tăng trưởng; chủ nợ quan tâm khả năng trả nợ. Cùng một tỷ số có thể được đọc khác nhau tùy người dùng.</p>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Thanh khoản</h3>
+          <div class="content">
+            <div class="formula"><div class="equation">Current ratio = TSNH / Nợ NH</div><p>Liên hệ trực tiếp với NWC: current &gt; 1 tương ứng NWC dương nếu các số dương.</p></div>
+            <div class="formula"><div class="equation">Quick ratio = (Tiền + CK ngắn hạn + Phải thu) / Nợ NH</div><p>Loại hàng tồn kho vì thường mất thời gian bán và có rủi ro giảm giá.</p></div>
+            <div class="formula"><div class="equation">Cash ratio = Tiền và tương đương tiền / Nợ NH</div><p>Chuẩn khắt khe nhất, nhưng quá cao có thể cho thấy tiền nhàn rỗi.</p></div>
+            <div class="example"><h4>Suy ra tồn kho từ hai tỷ số</h4><p>Current = 2,3; quick = 1,0; nợ NH = 100 tỷ; giả sử chênh lệch chỉ do tồn kho.</p><ol class="steps"><li>TSNH = 2,3 x 100 = 230 tỷ.</li><li>Tài sản nhanh = 1,0 x 100 = 100 tỷ.</li><li>Tồn kho = 230 - 100 = <strong>130 tỷ</strong>.</li></ol></div>
+            <div class="callout warning"><strong>Bẫy tỷ số khi trả nợ:</strong> nếu dùng tiền trả nợ ngắn hạn, cả tử và mẫu quick ratio cùng giảm một lượng. Tỷ số tăng nếu ban đầu &gt; 1, giảm nếu &lt; 1, và không đổi nếu = 1. Không thể kết luận "không đổi" nếu đề không cho tỷ số ban đầu.</div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Hiệu quả hoạt động</h3>
+          <div class="content">
+            <div class="table-wrap"><table><thead><tr><th>Chỉ số</th><th>Công thức</th><th>Cách đọc</th></tr></thead><tbody>
+              <tr><td>Vòng quay tổng tài sản</td><td>Doanh thu / TS bình quân</td><td>Một đồng tài sản tạo bao nhiêu doanh thu.</td></tr>
+              <tr><td>Vòng quay TSCĐ</td><td>Doanh thu / TSCĐ ròng BQ</td><td>Cường độ sử dụng năng lực dài hạn.</td></tr>
+              <tr><td>Vòng quay VLĐR</td><td>Doanh thu / VLĐR bình quân</td><td>Khả năng tạo doanh thu từ vốn lưu động ròng.</td></tr>
+              <tr><td>Vòng quay tồn kho</td><td>Giá vốn / HTK bình quân</td><td>Số lần tồn kho luân chuyển.</td></tr>
+              <tr><td>DIO</td><td>365 / Vòng quay HTK</td><td>Số ngày hàng nằm trong kho.</td></tr>
+              <tr><td>Vòng quay phải thu</td><td>Doanh thu bán chịu / Phải thu BQ</td><td>Tốc độ thu hồi tín dụng bán hàng.</td></tr>
+              <tr><td>DSO</td><td>365 / Vòng quay phải thu</td><td>Số ngày từ bán chịu đến thu tiền.</td></tr>
+              <tr><td>Vòng quay phải trả</td><td>Mua chịu / Phải trả BQ</td><td>Tốc độ thanh toán nhà cung cấp.</td></tr>
+              <tr><td>DPO</td><td>365 / Vòng quay phải trả</td><td>Số ngày doanh nghiệp được nhà cung cấp tài trợ.</td></tr>
+            </tbody></table></div>
+            <div class="formula"><strong>Chu kỳ chuyển đổi tiền</strong><div class="equation">CCC = DIO + DSO - DPO</div><p>Đo số ngày từ lúc trả tiền mua hàng đến lúc thu tiền bán hàng. CCC ngắn thường giải phóng vốn, nhưng ép tồn kho hoặc tín dụng quá mức có thể hại doanh thu.</p></div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Nợ và khả năng trả lãi</h3>
+          <div class="content">
+            <div class="formula"><div class="equation">Nợ/Tài sản = Tổng nợ/Tổng TS &nbsp; | &nbsp; Nợ/VCSH = Tổng nợ/VCSH</div></div>
+            <div class="formula"><div class="equation">Times interest earned = EBIT / Chi phí lãi vay</div><p>Cho biết EBIT bao phủ lãi vay bao nhiêu lần. Không phản ánh trực tiếp lịch trả gốc hay tiền thật.</p></div>
+            <div class="example"><h4>Đòn bẩy khuếch đại ROE</h4><p>Hai công ty có tổng tài sản 1.000, EBIT 150, thuế 20%. U không nợ. L có nợ 50% tài sản, lãi 10%.</p><div class="table-wrap"><table><thead><tr><th></th><th>U</th><th>L</th></tr></thead><tbody><tr><td>Lãi vay</td><td>0</td><td>500 x 10% = 50</td></tr><tr><td>LN ròng</td><td>150(1-20%) = 120</td><td>(150-50)(1-20%) = 80</td></tr><tr><td>VCSH</td><td>1.000</td><td>500</td></tr><tr><td>ROE</td><td>12%</td><td>16%</td></tr></tbody></table></div><p>L có ROE cao hơn vì lợi suất tài sản trước lãi lớn hơn chi phí nợ. Nếu EBIT giảm, đòn bẩy có thể làm ROE giảm nhanh và tăng rủi ro mất khả năng trả nợ.</p></div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Sinh lời và DuPont</h3>
+          <div class="content">
+            <div class="formula"><div class="equation">Biên gộp = LN gộp/Doanh thu &nbsp; | &nbsp; Biên EBIT = EBIT/Doanh thu</div></div>
+            <div class="formula"><div class="equation">Biên ròng = LN ròng/Doanh thu &nbsp; | &nbsp; ROA = LN ròng/TS BQ &nbsp; | &nbsp; ROE = LN ròng/VCSH BQ</div></div>
+            <div class="formula"><strong>DuPont 3 bước</strong><div class="equation">ROE = (LN ròng/DT) x (DT/TS) x (TS/VCSH)</div><p>= Biên ròng x Vòng quay tài sản x Số nhân VCSH.</p></div>
+            <p>ROE cao có thể đến từ hoạt động tốt hoặc đòn bẩy cao. DuPont tách ba nguồn để tránh kết luận nhầm.</p>
+            <div class="example"><h4>Công ty CP Mặt trời trong slide</h4><p>TSNH 50.190; nợ NH 25.532; tổng TS 81.890; tổng nợ 47.523; VCSH 34.367; doanh thu 112.760; EBIT 11.520; lãi vay 850; LN ròng 6.402 (triệu đồng).</p><div class="table-wrap"><table><thead><tr><th>Chỉ số</th><th>Kết quả</th><th>Nhận xét ban đầu</th></tr></thead><tbody>
+              <tr><td>Current</td><td>1,97</td><td>TSNH gần 1,97 lần nợ NH.</td></tr>
+              <tr><td>Quick</td><td>0,89</td><td>Loại tồn kho thì tài sản nhanh thấp hơn nợ NH.</td></tr>
+              <tr><td>Vòng quay TS</td><td>1,38</td><td>Mỗi đồng TS tạo 1,38 đồng doanh thu.</td></tr>
+              <tr><td>Nợ/TS</td><td>58,03%</td><td>Hơn nửa tài sản được tài trợ bằng nợ.</td></tr>
+              <tr><td>TIE</td><td>13,55 lần</td><td>EBIT bao phủ lãi vay khá lớn trong kỳ minh họa.</td></tr>
+              <tr><td>Biên EBIT</td><td>10,22%</td><td>100 đồng doanh thu tạo 10,22 đồng EBIT.</td></tr>
+              <tr><td>Biên ròng</td><td>5,68%</td><td>Sau lãi và thuế còn 5,68 đồng.</td></tr>
+              <tr><td>ROA</td><td>7,82%</td><td>Lợi nhuận trên tài sản cuối kỳ.</td></tr>
+              <tr><td>ROE</td><td>18,63%</td><td>Lợi nhuận trên VCSH cuối kỳ.</td></tr>
+            </tbody></table></div><p>Kiểm tra DuPont: 5,68% x 1,38 x 2,38 ≈ 18,63%.</p></div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Tỷ số thị trường và giới hạn</h3>
+          <div class="content">
+            <div class="formula"><div class="equation">EPS = LN dành cho CĐ thường / Số CP bình quân</div></div>
+            <div class="formula"><div class="equation">P/E = Giá thị trường mỗi CP / EPS</div><p>P/E cho biết nhà đầu tư trả bao nhiêu đồng cho một đồng lợi nhuận hiện tại.</p></div>
+            <div class="example"><h4>Ví dụ EPS và P/E</h4><p>LN ròng 12 tỷ; 1 triệu cổ phiếu; giá 50.000 đồng. EPS = 12.000 đồng; P/E = 50.000/12.000 = <strong>4,17 lần</strong>.</p></div>
+            <h4>Năm giới hạn cần nhớ</h4>
+            <ul>
+              <li>Chính sách kế toán và ước tính khác nhau làm tỷ số khó so sánh.</li>
+              <li>Số cuối kỳ có thể chịu mùa vụ hoặc hành vi làm đẹp báo cáo.</li>
+              <li>Lạm phát làm giá trị lịch sử của tài sản thiếu đồng nhất.</li>
+              <li>Doanh nghiệp đa ngành không có một chuẩn ngành hoàn hảo.</li>
+              <li>Tỷ số mô tả quá khứ; định giá cần dòng tiền và triển vọng tương lai.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section searchable chapter ch4 reveal" id="chuong-4">
+      <div class="container">
+        <div class="section-head">
+          <p class="chapter-label">Chương 4</p>
+          <h2>Giá trị thời gian của tiền.</h2>
+          <p>Mọi phép định giá đều bắt đầu bằng một quy tắc: chỉ cộng hoặc so sánh tiền khi chúng đã được đưa về cùng thời điểm.</p>
+        </div>
+
+        <article class="topic-block">
+          <h3>Lãi và dòng thời gian</h3>
+          <div class="content">
+            <div class="terms">
+              <div class="term"><strong>Lãi đơn</strong><p>Lãi chỉ tính trên gốc ban đầu. I = P x n x k.</p></div>
+              <div class="term"><strong>Lãi kép</strong><p>Lãi kỳ trước nhập vào gốc và tiếp tục sinh lãi. FV = PV(1+k)<sup>n</sup>.</p></div>
+              <div class="term"><strong>Ghép lãi</strong><p>Đưa tiền từ hiện tại sang tương lai bằng tỷ suất sinh lời.</p></div>
+              <div class="term"><strong>Chiết khấu</strong><p>Đưa tiền tương lai về hiện tại bằng tỷ lệ chiết khấu phản ánh thời gian và rủi ro.</p></div>
+            </div>
+            <div class="example">
+              <h4>10 triệu đồng, 10%/năm, 5 năm</h4>
+              <div class="table-wrap"><table><thead><tr><th>Cách tính</th><th>Tiền lãi</th><th>Giá trị cuối kỳ</th></tr></thead><tbody><tr><td>Lãi đơn</td><td>10 x 10% x 5 = 5 triệu</td><td>15 triệu</td></tr><tr><td>Lãi kép</td><td>10(1,10)<sup>5</sup> - 10 = 6,1051 triệu</td><td>16,1051 triệu</td></tr></tbody></table></div>
+              <p>Khoảng chênh 1,1051 triệu là hiệu ứng "lãi sinh lãi".</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Một khoản tiền</h3>
+          <div class="content">
+            <div class="formula"><strong>Giá trị tương lai</strong><div class="equation">FV<sub>n</sub> = PV(1+k)<sup>n</sup></div><p>FVF(k,n) = (1+k)<sup>n</sup>.</p></div>
+            <div class="formula"><strong>Giá trị hiện tại</strong><div class="equation">PV = FV<sub>n</sub>/(1+k)<sup>n</sup></div><p>PVF(k,n) = 1/(1+k)<sup>n</sup> và PVF = 1/FVF.</p></div>
+            <div class="example">
+              <h4>Quỹ đại học cho con</h4>
+              <p>Gửi 5 triệu khi con chào đời, lãi 6%/năm, sau 18 năm:</p>
+              <p class="equation">FV = 5 x 1,06<sup>18</sup> = 14,2717 triệu đồng</p>
+              <p>Lãi suất tăng hoặc thời gian dài hơn làm FV tăng theo hàm mũ, không tăng tuyến tính.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Niên kim</h3>
+          <div class="content">
+            <p><strong>Chuỗi tiền đều (annuity)</strong> gồm các khoản bằng nhau xuất hiện ở các thời điểm cách đều. Phải xác định dòng tiền đầu kỳ hay cuối kỳ trước khi bấm máy.</p>
+            <div class="terms">
+              <div class="term"><strong>Niên kim cuối kỳ</strong><p>Khoản đầu tiên xuất hiện cuối kỳ 1. Ví dụ: trả nợ vào cuối mỗi tháng.</p></div>
+              <div class="term"><strong>Niên kim đầu kỳ</strong><p>Khoản đầu tiên xuất hiện ngay tại t=0. Mỗi dòng tiền sinh lãi thêm một kỳ.</p></div>
+              <div class="term"><strong>Vĩnh cửu</strong><p>Chuỗi tiền đều không có điểm kết thúc. PV = CF/k.</p></div>
+              <div class="term"><strong>Chuỗi tiền biến đổi</strong><p>Chiết khấu hoặc ghép lãi từng dòng tiền riêng rồi cộng lại.</p></div>
+            </div>
+            <div class="formula"><strong>Niên kim cuối kỳ</strong><div class="equation">PVFA = [1-(1+k)<sup>-n</sup>]/k</div><p>FVFA = [(1+k)<sup>n</sup>-1]/k.</p></div>
+            <div class="example">
+              <h4>Tiết kiệm 20.000 USD sau 5 năm</h4>
+              <p>Gửi cuối mỗi năm, lãi 10%:</p>
+              <ol class="steps">
+                <li>FVFA(10%,5) = [(1,10)<sup>5</sup>-1]/0,10 = 6,1051.</li>
+                <li>CF = 20.000/6,1051 = <strong>3.275,95 USD/năm</strong>.</li>
+                <li>Nếu gửi đầu mỗi năm, khoản cần gửi nhỏ hơn vì mỗi khoản được hưởng thêm một kỳ lãi.</li>
+              </ol>
+            </div>
+            <div class="example">
+              <h4>Dòng tiền không đều của xưởng bánh</h4>
+              <p>Đầu tư cuối năm 1-5 lần lượt 50, 40, 25, 10, 10 triệu; lãi 10%. Giá trị ở cuối năm 5:</p>
+              <p class="equation">50(1,1)<sup>4</sup> + 40(1,1)<sup>3</sup> + 25(1,1)<sup>2</sup> + 10(1,1) + 10 = 177,695 triệu</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Lãi suất</h3>
+          <div class="content">
+            <div class="terms">
+              <div class="term"><strong>APR</strong><p>Lãi suất danh nghĩa năm, chưa phản ánh đầy đủ số lần ghép lãi trong năm.</p></div>
+              <div class="term"><strong>EAR</strong><p>Lãi suất thực tế năm sau khi tính tác động ghép lãi. Dùng để so sánh khoản vay hoặc tiền gửi khác tần suất.</p></div>
+              <div class="term"><strong>Lãi suất danh nghĩa theo Fisher</strong><p>Tỷ lệ quan sát trên thị trường, bao gồm lãi thực và kỳ vọng lạm phát.</p></div>
+              <div class="term"><strong>Lãi suất thực</strong><p>Mức tăng sức mua sau khi loại ảnh hưởng lạm phát.</p></div>
+            </div>
+            <div class="formula"><strong>Fisher chính xác</strong><div class="equation">1+i = (1+r)(1+π)</div><p>i: lãi danh nghĩa; r: lãi thực; π: lạm phát. Xấp xỉ khi tỷ lệ nhỏ: r ≈ i - π.</p></div>
+            <div class="formula"><strong>Giải ngược thời gian và lãi suất</strong><div class="equation">n = ln(FV/PV)/ln(1+k)</div><p>Với một khoản tiền: k = (FV/PV)<sup>1/n</sup>-1. Với niên kim, dùng máy tài chính, bảng hệ số hoặc nội suy.</p></div>
+            <div class="example">
+              <h4>APR 24%, ghép lãi tháng</h4>
+              <p class="equation">EAR = (1+0,24/12)<sup>12</sup>-1 = 26,8242%</p>
+              <p>Không so trực tiếp APR 24% ghép tháng với lãi 25% ghép năm. Hãy đổi cả hai về EAR.</p>
+            </div>
+            <div class="callout warning"><strong>Bẫy thường gặp:</strong> k và n phải cùng kỳ. Lãi tháng đi với số tháng; lãi nửa năm đi với số nửa năm. Không tự chia EAR cho 12 để ra lãi tháng.</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section searchable ch3 reveal" id="dinh-gia">
+      <div class="container">
+        <div class="section-head">
+          <p class="chapter-label">Chuyên đề từ Bài 3</p>
+          <h2>Định giá tài sản tài chính.</h2>
+          <p>Giá trị nội tại là hiện giá của toàn bộ dòng tiền kỳ vọng mà tài sản tạo ra cho người nắm giữ.</p>
+        </div>
+
+        <article class="topic-block">
+          <h3>Trái phiếu</h3>
+          <div class="content">
+            <p><strong>Trái phiếu</strong> là công cụ nợ dài hạn do Chính phủ, chính quyền địa phương hoặc doanh nghiệp phát hành. Người mua là chủ nợ, không phải chủ sở hữu.</p>
+            <div class="terms">
+              <div class="term"><strong>Mệnh giá (Face value)</strong><p>Số tiền gốc được hoàn trả khi đáo hạn.</p></div>
+              <div class="term"><strong>Coupon rate</strong><p>Tỷ lệ dùng để tính tiền lãi định kỳ trên mệnh giá.</p></div>
+              <div class="term"><strong>Coupon payment</strong><p>Tiền lãi mỗi năm = mệnh giá x coupon rate; chia theo số kỳ trả lãi.</p></div>
+              <div class="term"><strong>Yield to maturity</strong><p>Tỷ suất sinh lời yêu cầu nếu giữ trái phiếu đến đáo hạn, dùng làm tỷ lệ chiết khấu.</p></div>
+              <div class="term"><strong>Senior / Junior</strong><p>Thứ tự ưu tiên thanh toán cao hơn / thấp hơn khi tổ chức mất khả năng trả nợ.</p></div>
+              <div class="term"><strong>Zero-coupon bond</strong><p>Không trả coupon định kỳ; bán dưới mệnh giá và trả mệnh giá khi đáo hạn.</p></div>
+            </div>
+            <div class="formula"><strong>Trái phiếu coupon</strong><div class="equation">P = Σ C/(1+k)<sup>t</sup> + F/(1+k)<sup>n</sup></div></div>
+            <div class="formula"><strong>Trái phiếu vĩnh cửu và zero coupon</strong><div class="equation">P<sub>perpetual</sub> = C/k &nbsp; | &nbsp; P<sub>zero</sub> = F/(1+k)<sup>n</sup></div></div>
+            <div class="example">
+              <h4>Trái phiếu trả lãi nửa năm</h4>
+              <p>Mệnh giá 1.000 USD, coupon 10%, đáo hạn 10 năm, lợi suất yêu cầu 12%, trả lãi 2 lần/năm.</p>
+              <ol class="steps">
+                <li>C mỗi nửa năm = 1.000 x 10%/2 = 50 USD.</li>
+                <li>k mỗi nửa năm = 12%/2 = 6%; n = 10 x 2 = 20 kỳ.</li>
+                <li>P = 50.PVFA(6%,20) + 1.000.PVF(6%,20) = <strong>885,30 USD</strong>.</li>
+              </ol>
+              <p>Coupon rate thấp hơn yield nên trái phiếu bán dưới mệnh giá. Nếu coupon = yield, giá bằng mệnh giá.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Cổ phiếu</h3>
+          <div class="content">
+            <div class="terms">
+              <div class="term"><strong>Cổ phiếu thường</strong><p>Quyền sở hữu còn lại, cổ tức không cố định, thường có quyền biểu quyết.</p></div>
+              <div class="term"><strong>Cổ phiếu ưu đãi</strong><p>Cổ tức thường cố định, ưu tiên hơn cổ phiếu thường nhưng sau chủ nợ; thường không có ngày đáo hạn.</p></div>
+              <div class="term"><strong>Giá trị nội tại</strong><p>Giá trị ước tính từ dòng tiền và tỷ suất sinh lời yêu cầu.</p></div>
+              <div class="term"><strong>Giá thị trường</strong><p>Giá giao dịch. Nếu giá thị trường cao hơn giá trị nội tại, tài sản có thể đang bị định giá cao theo giả định mô hình.</p></div>
+            </div>
+            <div class="formula"><strong>Cổ phiếu ưu đãi / cổ tức không tăng</strong><div class="equation">P<sub>0</sub> = D/k</div></div>
+            <div class="formula"><strong>Gordon tăng trưởng đều</strong><div class="equation">P<sub>0</sub> = D<sub>1</sub>/(k-g) = D<sub>0</sub>(1+g)/(k-g)</div><p>Phù hợp khi tăng trưởng ổn định dài hạn và k &gt; g.</p></div>
+            <div class="example">
+              <h4>Mô hình Gordon</h4>
+              <p>D<sub>0</sub> = 3,24 USD; g = 8%; k = 15%.</p>
+              <ol class="steps">
+                <li>D<sub>1</sub> = 3,24 x 1,08 = 3,4992 USD.</li>
+                <li>P<sub>0</sub> = 3,4992/(0,15 - 0,08) = <strong>49,99 USD</strong>.</li>
+              </ol>
+            </div>
+            <div class="example">
+              <h4>Tăng trưởng hai giai đoạn</h4>
+              <p>D<sub>0</sub> = 3,24; tăng 16% trong 3 năm, sau đó tăng ổn định 8%; k = 15%.</p>
+              <ol class="steps">
+                <li>Dự báo D<sub>1</sub>, D<sub>2</sub>, D<sub>3</sub> theo 16%.</li>
+                <li>Tính D<sub>4</sub> = D<sub>3</sub>(1,08), rồi P<sub>3</sub> = D<sub>4</sub>/(0,15-0,08).</li>
+                <li>Chiết khấu D<sub>1</sub>, D<sub>2</sub>, D<sub>3</sub> và P<sub>3</sub> về t=0. Giá trị = <strong>61,19 USD</strong>.</li>
+              </ol>
+            </div>
+            <div class="callout warning"><strong>Độ nhạy cao:</strong> khi k gần g, mẫu số rất nhỏ nên giá thay đổi mạnh. Không dùng mức tăng trưởng vĩnh viễn vượt tăng trưởng bền vững của nền kinh tế.</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section searchable chapter ch5 reveal" id="chuong-5">
+      <div class="container">
+        <div class="section-head">
+          <p class="chapter-label">Chương 5</p>
+          <h2>Rủi ro và lợi nhuận.</h2>
+          <p>Nhà đầu tư không được trả công cho mọi biến động. Thị trường chỉ trả phần bù cho rủi ro hệ thống không thể loại bỏ bằng đa dạng hóa.</p>
+        </div>
+
+        <article class="topic-block">
+          <h3>Lợi nhuận kỳ vọng</h3>
+          <div class="content">
+            <div class="terms">
+              <div class="term"><strong>Holding period return</strong><p>Lợi nhuận trong kỳ gồm thu nhập tiền mặt và thay đổi giá, chia giá đầu kỳ.</p></div>
+              <div class="term"><strong>Expected return</strong><p>Bình quân gia quyền lợi nhuận có thể xảy ra theo xác suất.</p></div>
+              <div class="term"><strong>Risk premium</strong><p>Phần lợi nhuận yêu cầu vượt lãi suất phi rủi ro.</p></div>
+              <div class="term"><strong>Realized return</strong><p>Lợi nhuận thực tế đã xảy ra, có thể khác xa kỳ vọng.</p></div>
+            </div>
+            <div class="formula"><div class="equation">HPR = (D<sub>1</sub> + P<sub>1</sub> - P<sub>0</sub>) / P<sub>0</sub></div></div>
+            <div class="formula"><div class="equation">E(R) = Σ p<sub>s</sub>R<sub>s</sub></div><p>Tổng xác suất bằng 1. Kỳ vọng là trung bình xác suất, không phải kết quả chắc chắn.</p></div>
+            <div class="example"><h4>Ba trạng thái kinh tế</h4><p>Suy thoái 20% cho lợi nhuận -10%; bình thường 50% cho 12%; tăng trưởng 30% cho 24%.</p><p class="equation">E(R) = 0,2(-10%) + 0,5(12%) + 0,3(24%) = 11,2%</p></div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Đo rủi ro</h3>
+          <div class="content">
+            <div class="formula"><strong>Phương sai và độ lệch chuẩn</strong><div class="equation">σ² = Σ p<sub>s</sub>[R<sub>s</sub>-E(R)]² &nbsp; | &nbsp; σ = √σ²</div><p>Độ lệch chuẩn càng cao, lợi nhuận càng phân tán quanh kỳ vọng.</p></div>
+            <div class="formula"><strong>Hệ số biến thiên</strong><div class="equation">CV = σ/E(R)</div><p>Đo rủi ro trên mỗi đơn vị lợi nhuận kỳ vọng, hữu ích khi so tài sản có kỳ vọng khác nhau nhưng không thay thế phân tích danh mục.</p></div>
+            <p>Độ lệch chuẩn đo tổng rủi ro khi nắm tài sản riêng lẻ. Trong danh mục đa dạng, phần thị trường quan tâm là mức đóng góp của tài sản vào rủi ro danh mục.</p>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Danh mục và đa dạng hóa</h3>
+          <div class="content">
+            <div class="formula"><div class="equation">E(R<sub>p</sub>) = Σ w<sub>i</sub>E(R<sub>i</sub>) &nbsp; | &nbsp; β<sub>p</sub> = Σ w<sub>i</sub>β<sub>i</sub></div></div>
+            <p>Lợi nhuận kỳ vọng danh mục và beta danh mục là bình quân gia quyền. Rủi ro danh mục không chỉ là bình quân độ lệch chuẩn vì còn phụ thuộc <strong>hiệp phương sai</strong> hoặc <strong>tương quan</strong> giữa các tài sản.</p>
+            <div class="formula"><strong>Danh mục hai tài sản</strong><div class="equation">σ<sub>p</sub>² = w<sub>A</sub>²σ<sub>A</sub>² + w<sub>B</sub>²σ<sub>B</sub>² + 2w<sub>A</sub>w<sub>B</sub>ρ<sub>AB</sub>σ<sub>A</sub>σ<sub>B</sub></div></div>
+            <div class="terms">
+              <div class="term"><strong>Rủi ro riêng</strong><p>Rủi ro công ty hoặc ngành, như lỗi sản phẩm, đình công, mất khách hàng. Có thể giảm mạnh bằng đa dạng hóa.</p></div>
+              <div class="term"><strong>Rủi ro hệ thống</strong><p>Rủi ro từ lãi suất, suy thoái, lạm phát, khủng hoảng thị trường. Không thể loại bằng cách chỉ tăng số cổ phiếu.</p></div>
+            </div>
+            <div class="callout"><strong>Trực giác:</strong> thêm nhiều cổ phiếu cùng ngành chưa chắc đa dạng tốt. Tài sản có tương quan thấp hoặc âm mới làm rủi ro danh mục giảm mạnh.</div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Beta</h3>
+          <div class="content">
+            <p><strong>Beta</strong> đo mức nhạy của lợi nhuận tài sản với biến động thị trường, hay mức rủi ro hệ thống tương đối.</p>
+            <div class="formula"><div class="equation">β<sub>i</sub> = Cov(R<sub>i</sub>,R<sub>m</sub>) / Var(R<sub>m</sub>)</div></div>
+            <div class="table-wrap"><table><thead><tr><th>Beta</th><th>Cách hiểu</th></tr></thead><tbody>
+              <tr><td>β = 1</td><td>Rủi ro hệ thống tương đương thị trường.</td></tr>
+              <tr><td>β &gt; 1</td><td>Nhạy hơn thị trường, yêu cầu lợi nhuận cao hơn nếu các yếu tố khác không đổi.</td></tr>
+              <tr><td>0 &lt; β &lt; 1</td><td>Ít nhạy hơn thị trường nhưng vẫn cùng chiều trung bình.</td></tr>
+              <tr><td>β &lt; 0</td><td>Có xu hướng ngược chiều thị trường, hiếm với cổ phiếu thông thường.</td></tr>
+            </tbody></table></div>
+            <div class="example"><h4>Beta danh mục</h4><p>Đầu tư 50% vào A beta 0,7 và 50% vào B beta 1,3:</p><p class="equation">β<sub>p</sub> = 0,5(0,7) + 0,5(1,3) = 1,0</p></div>
+            <p>Beta là ước lượng từ dữ liệu lịch sử và có thể thay đổi khi đòn bẩy, ngành kinh doanh hoặc mô hình hoạt động thay đổi.</p>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>CAPM và SML</h3>
+          <div class="content">
+            <div class="formula"><strong>Capital Asset Pricing Model</strong><div class="equation">k<sub>i</sub> = r<sub>f</sub> + β<sub>i</sub>[E(R<sub>m</sub>)-r<sub>f</sub>]</div><p>r<sub>f</sub>: lãi phi rủi ro; E(R<sub>m</sub>)-r<sub>f</sub>: phần bù rủi ro thị trường.</p></div>
+            <p><strong>Security Market Line (SML)</strong> biểu diễn lợi nhuận yêu cầu theo beta. Giao điểm là r<sub>f</sub>; độ dốc là phần bù rủi ro thị trường.</p>
+            <div class="example"><h4>Hai cổ phiếu X và Y</h4><p>r<sub>f</sub> = 5%; k<sub>m</sub> = 12%; β<sub>X</sub> = 1,45; β<sub>Y</sub> = 0,85.</p><ol class="steps"><li>Phần bù thị trường = 12% - 5% = 7%.</li><li>k<sub>X</sub> = 5% + 1,45 x 7% = 15,15%.</li><li>k<sub>Y</sub> = 5% + 0,85 x 7% = 10,95%.</li><li>Chênh lệch = <strong>4,20%</strong>.</li></ol></div>
+            <div class="callout warning"><strong>CAPM là mô hình, không phải lời tiên tri.</strong> Kết quả nhạy với beta, lãi phi rủi ro và phần bù thị trường ước tính. Dùng làm tỷ suất yêu cầu nhất quán, rồi kiểm tra độ nhạy.</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section searchable chapter ch6 reveal" id="chuong-6">
+      <div class="container">
+        <div class="section-head">
+          <p class="chapter-label">Chương 6</p>
+          <h2>Thẩm định dự án đầu tư.</h2>
+          <p>NPV đo giá trị tăng thêm trực tiếp. Các chỉ tiêu tỷ lệ và thời gian hữu ích để bổ trợ, nhưng không nên lấn át NPV khi mục tiêu là tối đa hóa giá trị.</p>
+        </div>
+
+        <article class="topic-block">
+          <h3>Loại dự án và quy trình</h3>
+          <div class="content">
+            <div class="terms">
+              <div class="term"><strong>Dự án độc lập</strong><p>Chấp nhận một dự án không làm thay đổi dòng tiền hoặc quyết định dự án khác.</p></div>
+              <div class="term"><strong>Dự án loại trừ nhau</strong><p>Chọn dự án này đồng nghĩa từ bỏ dự án khác. Khi chỉ tiêu xung đột, ưu tiên NPV tại chi phí vốn phù hợp.</p></div>
+              <div class="term"><strong>Dòng tiền thông thường</strong><p>Một dòng ra ban đầu, sau đó là các dòng vào. Thường có một IRR.</p></div>
+              <div class="term"><strong>Dòng tiền không thông thường</strong><p>Dấu dòng tiền đổi nhiều lần, có thể tạo nhiều IRR hoặc không có IRR hữu ích.</p></div>
+            </div>
+            <ol>
+              <li>Đề xuất và sàng lọc chiến lược.</li>
+              <li>Dự báo dòng tiền tăng thêm sau thuế.</li>
+              <li>Chọn chi phí vốn phản ánh rủi ro dự án.</li>
+              <li>Tính NPV và các chỉ tiêu bổ trợ.</li>
+              <li>Ra quyết định, giám sát thực hiện và hậu kiểm.</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Payback</h3>
+          <div class="content">
+            <p><strong>Thời gian hoàn vốn</strong> là thời gian cần để dòng tiền tích lũy bù đầu tư ban đầu. Với dòng tiền đều: Payback = Đầu tư ban đầu/CF hằng năm.</p>
+            <div class="example"><h4>Ví dụ 1.000 và 350 mỗi năm</h4><p>Payback thường = 1.000/350 = <strong>2,86 năm</strong>.</p><p>Nếu chiết khấu 11%, sau ba năm PV tích lũy khoảng 855,15; PV năm 4 khoảng 230,55. Discounted payback ≈ 3 + (1.000-855,15)/230,55 = <strong>3,63 năm</strong>.</p></div>
+            <div class="table-wrap"><table><thead><tr><th>Ưu điểm</th><th>Nhược điểm</th></tr></thead><tbody><tr><td>Dễ hiểu, nhấn mạnh thanh khoản và thu hồi nhanh</td><td>Payback thường bỏ giá trị thời gian; cả hai dạng bỏ dòng tiền sau mốc hoàn vốn và ngưỡng chọn mang tính chủ quan.</td></tr></tbody></table></div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>NPV</h3>
+          <div class="content">
+            <div class="formula"><div class="equation">NPV = Σ<sub>t=0</sub><sup>n</sup> CF<sub>t</sub>/(1+k)<sup>t</sup></div></div>
+            <ul>
+              <li>Dự án độc lập: chấp nhận nếu NPV &gt; 0.</li>
+              <li>Dự án loại trừ nhau cùng mức rủi ro: chọn NPV cao nhất nếu không có ràng buộc khác.</li>
+              <li>NPV = 0 nghĩa là dự án vừa đủ bù chi phí vốn, không phải không có lợi nhuận kế toán.</li>
+              <li>NPV giả định dòng tiền trung gian có thể tái đầu tư theo chi phí vốn phù hợp.</li>
+            </ul>
+            <div class="example"><h4>Kiểm tra câu 32 của file tham khảo</h4><p>CF<sub>0</sub> = -1.000; CF năm 1-4 = 350; WACC 11%.</p><p class="equation">NPV = 350.PVFA(11%,4) - 1.000 = 85,86</p><p>Dự án tạo thêm 85,86 đơn vị giá trị. Đáp án 81,56 trong bảng gốc là sai.</p></div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>PI</h3>
+          <div class="content">
+            <div class="formula"><div class="equation">PI = PV dòng tiền vào / PV dòng tiền ra</div><p>Chấp nhận dự án độc lập nếu PI &gt; 1. Quan hệ: NPV &gt; 0 tương ứng PI &gt; 1 khi cấu trúc chuẩn.</p></div>
+            <div class="example"><h4>Ví dụ PI</h4><p>Dòng tiền -1.000; 600; 700; 800; chi phí vốn 13%.</p><ol class="steps"><li>PV dòng vào = 600/1,13 + 700/1,13² + 800/1,13³ = 1.633,62.</li><li>PI = 1.633,62/1.000 = <strong>1,634</strong>.</li><li>NPV = 633,62.</li></ol><p>PI hữu ích khi vốn bị giới hạn, nhưng có thể xếp hạng sai dự án loại trừ nhau khác quy mô.</p></div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>IRR</h3>
+          <div class="content">
+            <div class="formula"><div class="equation">0 = Σ CF<sub>t</sub>/(1+IRR)<sup>t</sup></div><p>IRR là tỷ lệ chiết khấu làm NPV bằng 0.</p></div>
+            <ul>
+              <li>Dự án độc lập thông thường: chấp nhận nếu IRR &gt; chi phí vốn.</li>
+              <li>Dòng tiền đổi dấu nhiều lần có thể có nhiều IRR.</li>
+              <li>Dự án loại trừ nhau khác quy mô hoặc thời điểm có thể tạo xung đột IRR và NPV.</li>
+              <li>IRR truyền thống ngầm giả định tái đầu tư dòng tiền theo IRR, đôi khi quá lạc quan.</li>
+            </ul>
+            <div class="callout warning"><strong>Không chọn máy móc dự án có IRR cao nhất.</strong> Một dự án nhỏ IRR 40% có thể tạo ít tiền hơn dự án lớn IRR 22%. Nếu hai dự án loại trừ nhau, NPV đo trực tiếp giá trị tăng thêm.</div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>MIRR</h3>
+          <div class="content">
+            <p><strong>Modified IRR</strong> đưa dòng ra về hiện tại theo finance rate, đưa dòng vào về cuối dự án theo reinvestment rate, rồi tìm một tỷ lệ duy nhất nối hai giá trị.</p>
+            <div class="formula"><div class="equation">MIRR = (FV dòng vào / -PV dòng ra)<sup>1/n</sup> - 1</div></div>
+            <div class="example"><h4>Ví dụ MIRR</h4><p>Dự án -1.000; 600; 700; 800 trong 3 năm; finance rate và reinvestment rate đều 13%.</p><ol class="steps"><li>FV dòng vào tại năm 3 = 600(1,13)² + 700(1,13) + 800 = 2.357,14.</li><li>MIRR = (2.357,14/1.000)<sup>1/3</sup> - 1 = <strong>33,08%</strong>.</li></ol><p>MIRR tránh đa nghiệm và dùng giả định tái đầu tư hợp lý hơn, nhưng vẫn là tỷ lệ nên NPV vẫn là chuẩn tạo giá trị.</p></div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Khi chỉ tiêu xung đột</h3>
+          <div class="content">
+            <div class="table-wrap"><table><thead><tr><th>Tình huống</th><th>Ưu tiên</th><th>Lý do</th></tr></thead><tbody>
+              <tr><td>Dự án độc lập, không giới hạn vốn</td><td>Nhận mọi NPV dương</td><td>Mỗi dự án làm tăng giá trị.</td></tr>
+              <tr><td>Dự án loại trừ nhau</td><td>NPV cao nhất</td><td>Đo giá trị tiền tuyệt đối.</td></tr>
+              <tr><td>Giới hạn vốn một kỳ</td><td>Xem PI và tối ưu danh mục, sau đó kiểm tra NPV</td><td>Cần phân bổ nguồn vốn khan hiếm.</td></tr>
+              <tr><td>Đời dự án khác nhau, có thể lặp lại</td><td>Equivalent annual annuity hoặc chu kỳ thay thế chung</td><td>So sánh trên cơ sở thời gian tương đương.</td></tr>
+            </tbody></table></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section searchable reveal" id="phu-luc-bai-4">
+      <div class="container">
+        <div class="section-head">
+          <p class="chapter-label">Phụ lục từ Bài 4</p>
+          <h2>Số liệu và tỷ số trong slide.</h2>
+          <p>Giữ lại các bảng và công thức gốc để đối chiếu với phần giải thích đầy đủ ở Chương 2 và Chương 3.</p>
+        </div>
+
+        <article class="topic-block">
+          <h3>Thông tin và phương pháp</h3>
+          <div class="content">
+            <p><strong>Phân tích tài chính</strong> dùng khái niệm, phương pháp và công cụ để xử lý thông tin kế toán và quản lý, nhằm đánh giá tình hình tài chính, rủi ro và hiệu quả hoạt động.</p>
+            <h4>Người dùng</h4>
+            <ul>
+              <li><strong>Nhà quản trị:</strong> kiểm soát hiệu quả, thanh khoản, ngân sách và quyết định đầu tư.</li>
+              <li><strong>Cổ đông:</strong> quan tâm sinh lời, tăng trưởng, rủi ro và giá trị.</li>
+              <li><strong>Chủ nợ:</strong> quan tâm khả năng trả lãi, trả gốc và chất lượng tài sản bảo đảm.</li>
+              <li><strong>Nhà nước, nhân viên, đối tác:</strong> quan tâm thuế, tuân thủ, tính liên tục và khả năng thực hiện nghĩa vụ.</li>
+            </ul>
+            <h4>Bốn phương pháp</h4>
+            <div class="terms">
+              <div class="term"><strong>So sánh</strong><p>So số tuyệt đối hoặc tương đối giữa kỳ, với kế hoạch hay đối thủ.</p></div>
+              <div class="term"><strong>Xu hướng</strong><p>Chọn năm gốc = 100 để nhìn tốc độ thay đổi nhiều kỳ.</p></div>
+              <div class="term"><strong>Tỷ trọng</strong><p>Common-size: mỗi khoản mục Bảng CĐKT/Tổng tài sản; KQKD/Doanh thu.</p></div>
+              <div class="term"><strong>Tỷ số</strong><p>Tạo quan hệ kinh tế giữa các khoản mục để đánh giá thanh khoản, hiệu quả, nợ, sinh lời và thị trường.</p></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Bốn báo cáo</h3>
+          <div class="content">
+            <div class="table-wrap"><table><thead><tr><th>Báo cáo</th><th>Ảnh chụp hay bộ phim?</th><th>Trả lời câu hỏi</th></tr></thead><tbody>
+              <tr><td>Bảng cân đối kế toán</td><td>Ảnh chụp tại một thời điểm</td><td>Doanh nghiệp có tài sản gì và nguồn nào tài trợ?</td></tr>
+              <tr><td>Kết quả kinh doanh</td><td>Hoạt động trong một kỳ</td><td>Doanh thu, chi phí và lợi nhuận được tạo ra thế nào?</td></tr>
+              <tr><td>Lưu chuyển tiền tệ</td><td>Dòng tiền trong một kỳ</td><td>Tiền vào, ra từ kinh doanh, đầu tư, tài trợ ra sao?</td></tr>
+              <tr><td>Thuyết minh BCTC</td><td>Bối cảnh và chi tiết</td><td>Chính sách kế toán, khấu hao, tỷ giá và biến động quan trọng là gì?</td></tr>
+            </tbody></table></div>
+            <div class="formula"><strong>Phương trình kế toán</strong><div class="equation">Tài sản = Nợ phải trả + Vốn chủ sở hữu</div></div>
+            <p>Lợi nhuận ròng làm tăng lợi nhuận giữ lại nếu không phân phối hết. Dòng tiền cuối kỳ trên báo cáo lưu chuyển tiền tệ phải khớp biến động tiền trên bảng cân đối sau điều chỉnh.</p>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Vốn lưu động ròng</h3>
+          <div class="content">
+            <div class="formula"><strong>Hai cách nhìn tương đương</strong><div class="equation">VLĐR = TSNH - Nợ NH = Vốn dài hạn - Tài sản dài hạn</div></div>
+            <ul>
+              <li><strong>VLĐR dương:</strong> nguồn dài hạn tài trợ đủ tài sản dài hạn và còn dư cho nhu cầu ngắn hạn.</li>
+              <li><strong>VLĐR âm:</strong> một phần tài sản dài hạn được tài trợ bằng nguồn ngắn hạn, tạo rủi ro tái cấp vốn.</li>
+            </ul>
+            <p>VLĐR dương chưa chắc tối ưu. Tồn kho hoặc phải thu quá lớn có thể làm VLĐR cao nhưng tiền bị mắc kẹt.</p>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Các nhóm tỷ số</h3>
+          <div class="content">
+            <h4>Thanh khoản</h4>
+            <div class="formula"><div class="equation">Current = TSNH/Nợ NH</div><p>Quick = (Tiền + CK ngắn hạn + Phải thu)/Nợ NH. Cash ratio = Tiền tương đương tiền/Nợ NH.</p></div>
+            <h4>Hiệu quả hoạt động</h4>
+            <div class="table-wrap"><table><thead><tr><th>Tỷ số</th><th>Công thức</th><th>Ý nghĩa</th></tr></thead><tbody>
+              <tr><td>Vòng quay tổng tài sản</td><td>Doanh thu / TS bình quân</td><td>Một đồng tài sản tạo bao nhiêu doanh thu.</td></tr>
+              <tr><td>Vòng quay TSCĐ</td><td>Doanh thu / TSCĐ ròng bình quân</td><td>Cường độ sử dụng tài sản cố định.</td></tr>
+              <tr><td>Vòng quay tồn kho</td><td>Giá vốn / HTK bình quân</td><td>Số lần tồn kho luân chuyển.</td></tr>
+              <tr><td>Số ngày tồn kho</td><td>365 / Vòng quay HTK</td><td>Thời gian hàng nằm trong kho.</td></tr>
+              <tr><td>Vòng quay phải thu</td><td>Doanh thu bán chịu / Phải thu BQ</td><td>Tốc độ thu hồi tín dụng bán hàng.</td></tr>
+              <tr><td>DSO</td><td>365 / Vòng quay phải thu</td><td>Số ngày trung bình từ bán đến thu tiền.</td></tr>
+              <tr><td>Vòng quay phải trả</td><td>Mua chịu / Phải trả BQ</td><td>Tốc độ trả nhà cung cấp.</td></tr>
+            </tbody></table></div>
+            <h4>Cơ cấu vốn và sinh lời</h4>
+            <div class="formula"><div class="equation">Nợ/TS = Tổng nợ/Tổng TS &nbsp; | &nbsp; Nợ/VCSH = Tổng nợ/VCSH</div><p>Đòn bẩy làm khuếch đại cả ROE lẫn rủi ro.</p></div>
+            <div class="formula"><div class="equation">Biên HĐ = EBIT/Doanh thu &nbsp; | &nbsp; Biên ròng = LN ròng/Doanh thu</div><p>ROA = LN ròng/TS bình quân; ROE = LN ròng/VCSH bình quân.</p></div>
+            <h4>Thị trường</h4>
+            <div class="formula"><div class="equation">EPS = LN dành cho CĐ thường/Số CP bình quân</div><p>P/E = Giá thị trường/EPS. P/E cao có thể phản ánh kỳ vọng tăng trưởng, rủi ro thấp hoặc định giá cao.</p></div>
+            <div class="callout"><strong>Quy tắc mẫu số:</strong> khoản mục trên báo cáo KQKD là dòng chảy trong cả kỳ; tài sản và vốn là số dư tại một thời điểm. Khi có dữ liệu, dùng số dư bình quân đầu và cuối kỳ.</div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>DuPont và ví dụ</h3>
+          <div class="content">
+            <div class="formula"><strong>DuPont 3 thành phần</strong><div class="equation">ROE = Biên lợi nhuận ròng x Vòng quay TS x Số nhân VCSH</div><p>Số nhân VCSH = Tổng tài sản/VCSH.</p></div>
+            <p>DuPont cho biết ROE đến từ biên lợi nhuận tốt, sử dụng tài sản hiệu quả hay dùng nhiều nợ. Hai công ty có cùng ROE có thể có chất lượng rất khác nhau.</p>
+            <div class="example">
+              <h4>Công ty CP Mặt trời trong slide</h4>
+              <p>Dùng số cuối kỳ để minh họa: TSNH 50.190; nợ NH 25.532; tổng TS 81.890; nợ 47.523; VCSH 34.367; doanh thu 112.760; EBIT 11.520; LN ròng 6.402 (triệu đồng).</p>
+              <div class="table-wrap"><table><thead><tr><th>Chỉ số</th><th>Kết quả</th><th>Đọc nhanh</th></tr></thead><tbody>
+                <tr><td>Current ratio</td><td>1,97</td><td>TSNH gần 1,97 lần nợ NH.</td></tr>
+                <tr><td>Quick ratio</td><td>0,89</td><td>Loại tồn kho, tài sản nhanh chưa đủ 1 lần nợ NH.</td></tr>
+                <tr><td>Vòng quay TS</td><td>1,38</td><td>1 đồng TS tạo 1,38 đồng doanh thu.</td></tr>
+                <tr><td>Nợ/Tài sản</td><td>58,03%</td><td>Hơn nửa tài sản được tài trợ bằng nợ.</td></tr>
+                <tr><td>Biên EBIT</td><td>10,22%</td><td>100 đồng doanh thu tạo 10,22 đồng EBIT.</td></tr>
+                <tr><td>Biên ròng</td><td>5,68%</td><td>Sau lãi và thuế còn 5,68 đồng.</td></tr>
+                <tr><td>ROA</td><td>7,82%</td><td>Hiệu quả lợi nhuận trên tài sản.</td></tr>
+                <tr><td>ROE</td><td>18,63%</td><td>Lợi nhuận trên vốn chủ sở hữu.</td></tr>
+              </tbody></table></div>
+              <p>DuPont kiểm tra: 5,68% x 1,38 x 2,38 ≈ 18,63%.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section searchable chapter ch7 reveal" id="chuong-7">
+      <div class="container">
+        <div class="section-head">
+          <p class="chapter-label">Chương 7</p>
+          <h2>Dự toán vốn và dòng tiền dự án.</h2>
+          <p>Đánh giá dự án bằng dòng tiền tăng thêm sau thuế, không dùng lợi nhuận kế toán và không trộn quyết định đầu tư với quyết định tài trợ.</p>
+        </div>
+
+        <article class="topic-block">
+          <h3>Đầu tư dài hạn</h3>
+          <div class="content">
+            <p><strong>Đầu tư dài hạn</strong> là sử dụng vốn để hình thành tài sản cần thiết nhằm tối đa hóa giá trị doanh nghiệp trong tương lai dài.</p>
+            <p>Có thể phân loại theo cơ cấu vốn đầu tư (xây lắp, thiết bị, tài sản lưu động, liên doanh, tài sản tài chính) hoặc theo mục tiêu (hình thành doanh nghiệp, tăng năng lực, thay thế thiết bị, đầu tư ra bên ngoài).</p>
+            <div class="terms">
+              <div class="term"><strong>Dự án độc lập</strong><p>Chấp nhận một dự án không làm thay đổi dòng tiền của dự án khác.</p></div>
+              <div class="term"><strong>Dự án phụ thuộc</strong><p>Quyết định về một dự án phụ thuộc việc chấp nhận dự án khác.</p></div>
+              <div class="term"><strong>Dự án loại trừ nhau</strong><p>Chọn A đồng nghĩa từ bỏ B, thường do cùng giải pháp hoặc giới hạn nguồn lực.</p></div>
+              <div class="term"><strong>Capital budgeting</strong><p>Quy trình lập, phân tích và chọn khoản đầu tư dài hạn.</p></div>
+            </div>
+            <h4>Quy trình</h4>
+            <ol>
+              <li>Đưa ra đề xuất dự án.</li>
+              <li>Xác định dòng tiền tăng thêm.</li>
+              <li>Xác định tỷ lệ chiết khấu phù hợp rủi ro.</li>
+              <li>Thẩm định và ra quyết định.</li>
+              <li>Theo dõi, hậu kiểm sau khi dự án kết thúc.</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Bốn nguyên tắc dòng tiền</h3>
+          <div class="content">
+            <ol>
+              <li><strong>Dòng tiền thuần:</strong> dòng vào trừ dòng ra tại từng thời điểm.</li>
+              <li><strong>Sau thuế:</strong> đầu tư bằng tiền sau thuế nên lợi ích cũng đo sau thuế.</li>
+              <li><strong>Tăng thêm:</strong> chỉ tính phần thay đổi do quyết định làm dự án, theo công thức "có dự án trừ không có dự án".</li>
+              <li><strong>Chưa trả lãi vay:</strong> không trừ lãi vay khỏi dòng tiền dự án khi WACC đã phản ánh chi phí tài trợ. Trừ thêm sẽ tính chi phí vốn hai lần.</li>
+            </ol>
+            <div class="formula"><strong>Dòng tiền tăng thêm</strong><div class="equation">CF dự án = CF doanh nghiệp khi có dự án - CF khi không có dự án</div></div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Khoản nào được tính?</h3>
+          <div class="content">
+            <div class="table-wrap"><table><thead><tr><th>Khoản mục</th><th>Tính?</th><th>Lý do</th></tr></thead><tbody>
+              <tr><td>Chi phí chìm</td><td>Không</td><td>Đã phát sinh, không đổi dù chấp nhận hay từ chối dự án.</td></tr>
+              <tr><td>Chi phí cơ hội</td><td>Có</td><td>Lợi ích tốt nhất bị từ bỏ khi dùng nguồn lực cho dự án.</td></tr>
+              <tr><td>Chi phí chung phân bổ</td><td>Chỉ phần tăng thêm</td><td>Phân bổ kế toán không phải dòng tiền; chỉ tính nếu dự án làm chi phí thực tăng.</td></tr>
+              <tr><td>Vận chuyển, lắp đặt</td><td>Có</td><td>Cần thiết để đưa tài sản vào hoạt động.</td></tr>
+              <tr><td>Thay đổi VLĐR</td><td>Có</td><td>Tăng VLĐR là tiền bị giữ lại; thường thu hồi cuối dự án.</td></tr>
+              <tr><td>Cannibalization</td><td>Có</td><td>Doanh thu hoặc lợi nhuận sản phẩm hiện tại bị dự án mới lấy mất.</td></tr>
+              <tr><td>Ngoại tác tích cực</td><td>Có</td><td>Lợi ích tăng thêm cho bộ phận khác nếu ước tính hợp lý.</td></tr>
+              <tr><td>Lãi vay</td><td>Không trong FCF dự án</td><td>Đã phản ánh trong tỷ lệ chiết khấu khi dùng WACC.</td></tr>
+            </tbody></table></div>
+            <div class="example">
+              <h4>Chi phí chìm và chi phí cơ hội</h4>
+              <p>100 triệu đã trả để nghiên cứu khả thi là chi phí chìm, không đưa vào dòng tiền. Một bãi xe đang cho thuê được 200 triệu/năm mà phải lấy làm nhà máy tạo ra chi phí cơ hội 200 triệu/năm, phải đưa vào dòng tiền tăng thêm.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Ba vùng dòng tiền</h3>
+          <div class="content">
+            <h4>Năm 0: đầu tư ban đầu</h4>
+            <div class="formula"><div class="equation">CF<sub>0</sub> = - Giá mua - Lắp đặt - ΔVLĐR + Thu thanh lý tài sản cũ sau thuế</div></div>
+            <h4>Năm 1 đến n: dòng tiền hoạt động</h4>
+            <div class="formula"><div class="equation">OCF = EBIT(1-T) + Khấu hao</div><p>Cũng có thể tính: (Doanh thu - Chi phí tiền mặt)(1-T) + Khấu hao x T.</p></div>
+            <h4>Năm n: dòng tiền kết thúc</h4>
+            <div class="formula"><div class="equation">Terminal CF = OCF + Thanh lý sau thuế + Thu hồi VLĐR</div></div>
+            <div class="formula"><strong>Giá trị thanh lý sau thuế</strong><div class="equation">CF thanh lý = S - (S-BV)T</div><p>Nếu S &gt; BV, nộp thuế trên lãi; nếu S &lt; BV và khoản lỗ được khấu trừ, nhận lợi ích thuế.</p></div>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Khấu hao, VLĐR và ngoại tác</h3>
+          <div class="content">
+            <h4>Lá chắn thuế khấu hao</h4>
+            <div class="formula"><div class="equation">Lá chắn thuế khấu hao = Khấu hao x Thuế suất</div></div>
+            <p>Khấu hao không phải dòng tiền ra, nhưng làm EBIT chịu thuế thấp hơn. Khấu hao nhanh đưa lá chắn thuế về sớm hơn nên thường làm NPV tăng, nếu tổng khấu hao và các yếu tố khác không đổi.</p>
+            <h4>Lịch vốn lưu động ròng</h4>
+            <p>Dự án cần VLĐR 3 ở năm 0, tăng thêm 2 ở năm 1, giữ nguyên đến năm 4 và thu hồi toàn bộ 5 ở năm 5. Dòng tiền VLĐR là -3, -2, 0, 0, 0, +5. Chỉ thay đổi VLĐR đi vào dòng tiền, không trừ toàn bộ số dư mỗi năm.</p>
+            <div class="table-wrap"><table><thead><tr><th>Năm</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr></thead><tbody><tr><td>Số dư VLĐR dự án</td><td>3</td><td>5</td><td>5</td><td>5</td><td>5</td><td>0</td></tr><tr><td>Dòng tiền do thay đổi VLĐR</td><td>-3</td><td>-2</td><td>0</td><td>0</td><td>0</td><td>+5</td></tr></tbody></table></div>
+            <h4>Cannibalization và ngoại tác</h4>
+            <p>Nếu sản phẩm mới làm mất 8 triệu lợi nhuận sau thuế của sản phẩm cũ, 8 triệu là dòng tiền âm tăng thêm của dự án mới. Nếu dự án giúp bộ phận khác tăng 5 triệu dòng tiền sau thuế, 5 triệu là ngoại tác tích cực được cộng vào khi ước tính đáng tin.</p>
+          </div>
+        </article>
+
+        <article class="topic-block">
+          <h3>Ví dụ toàn dự án</h3>
+          <div class="content">
+            <div class="example">
+              <h4>Máy mới 6 năm</h4>
+              <p>Giá máy và lắp đặt 120 triệu; VLĐR ban đầu 10 triệu, thu hồi cuối năm 6; khấu hao đường thẳng 20 triệu/năm; doanh thu 140 triệu/năm; chi phí tiền mặt 78 triệu/năm; thuế 20%; không có giá trị thanh lý.</p>
+              <ol class="steps">
+                <li>EBIT = 140 - 78 - 20 = 42 triệu.</li>
+                <li>Thuế = 42 x 20% = 8,4 triệu.</li>
+                <li>OCF = 42(1-20%) + 20 = 53,6 triệu/năm.</li>
+                <li>CF<sub>0</sub> = -120 - 10 = -130 triệu.</li>
+                <li>Năm 1-5: 53,6 triệu; năm 6: 53,6 + 10 = 63,6 triệu.</li>
+              </ol>
+              <p>Nếu chi phí vốn 12%, NPV = <strong>95,44 triệu</strong>, nên dự án tạo giá trị theo giả định này.</p>
+            </div>
+            <div class="callout warning"><strong>Bẫy dấu:</strong> tăng VLĐR là dòng tiền âm; giảm hoặc thu hồi VLĐR là dòng tiền dương. Khấu hao không phải dòng tiền ra nhưng làm giảm thuế nên vẫn ảnh hưởng dòng tiền.</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section searchable reveal" id="glossary">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">{ Từ điển thuật ngữ }</p>
+          <h2>Nói đúng ngôn ngữ tài chính.</h2>
+          <p>Mở từng mục để ôn định nghĩa ngắn và cách hiểu trực giác.</p>
+        </div>
+        <div class="glossary">
+          <details><summary>Agency cost - Chi phí đại diện</summary><p>Thiệt hại và chi phí giám sát, khuyến khích phát sinh do lợi ích người quản lý và chủ sở hữu không hoàn toàn trùng nhau.</p></details>
+          <details><summary>Annuity - Niên kim</summary><p>Chuỗi khoản tiền bằng nhau xuất hiện cách đều theo thời gian.</p></details>
+          <details><summary>APR - Lãi suất danh nghĩa năm</summary><p>Lãi suất công bố theo năm, chưa phản ánh đầy đủ tác động ghép lãi nhiều lần.</p></details>
+          <details><summary>Beta</summary><p>Độ nhạy của lợi nhuận tài sản với biến động thị trường. Beta 1,2 hàm ý tài sản thường biến động mạnh hơn thị trường khoảng 20% theo mô hình tuyến tính.</p></details>
+          <details><summary>Book value - Giá trị sổ sách</summary><p>Giá trị ghi trên kế toán. Với TSCĐ thường bằng nguyên giá trừ khấu hao lũy kế.</p></details>
+          <details><summary>Cannibalization - Tự ăn mòn</summary><p>Dự án mới làm giảm doanh thu hoặc lợi nhuận của sản phẩm hiện tại.</p></details>
+          <details><summary>Capital expenditure - CapEx</summary><p>Chi tiền mua hoặc nâng cấp tài sản dài hạn.</p></details>
+          <details><summary>CAPM</summary><p>Mô hình xác định lợi nhuận yêu cầu từ lãi phi rủi ro, beta và phần bù rủi ro thị trường: k = rf + beta(km-rf).</p></details>
+          <details><summary>Covariance và correlation</summary><p>Hiệp phương sai cho biết hai lợi nhuận cùng biến động ra sao; hệ số tương quan chuẩn hóa mức đó trong khoảng -1 đến +1.</p></details>
+          <details><summary>Coupon</summary><p>Tiền lãi định kỳ của trái phiếu, thường tính từ mệnh giá nhân coupon rate.</p></details>
+          <details><summary>Current ratio - Hệ số thanh toán hiện hành</summary><p>Tài sản ngắn hạn chia nợ ngắn hạn.</p></details>
+          <details><summary>Discount rate - Tỷ lệ chiết khấu</summary><p>Tỷ suất sinh lời yêu cầu dùng để đưa dòng tiền tương lai về hiện tại.</p></details>
+          <details><summary>DSO - Kỳ thu tiền bình quân</summary><p>Số ngày trung bình từ bán chịu đến thu tiền.</p></details>
+          <details><summary>EAR - Lãi suất thực tế năm</summary><p>Tỷ lệ sinh lời hoặc chi phí thực trong một năm sau tác động ghép lãi.</p></details>
+          <details><summary>EBIT</summary><p>Lợi nhuận trước lãi vay và thuế, đại diện kết quả hoạt động trước quyết định tài trợ.</p></details>
+          <details><summary>EBT</summary><p>Lợi nhuận trước thuế sau khi đã trừ chi phí lãi vay.</p></details>
+          <details><summary>Efficient market - Thị trường hiệu quả</summary><p>Thị trường nơi giá phản ánh nhanh thông tin thuộc phạm vi của dạng hiệu quả đang xét.</p></details>
+          <details><summary>EVA - Giá trị kinh tế gia tăng</summary><p>NOPAT trừ chi phí sử dụng toàn bộ vốn đầu tư. EVA dương nghĩa là hoạt động tạo lợi nhuận vượt mức nhà cung cấp vốn yêu cầu.</p></details>
+          <details><summary>Expected return - Lợi nhuận kỳ vọng</summary><p>Bình quân gia quyền các mức lợi nhuận có thể xảy ra, với trọng số là xác suất của từng trạng thái.</p></details>
+          <details><summary>Face value - Mệnh giá</summary><p>Số tiền gốc trái phiếu hoàn trả khi đáo hạn.</p></details>
+          <details><summary>Free cash flow - FCF</summary><p>Dòng tiền còn lại sau chi tiêu cần thiết cho tài sản hoạt động, sẵn cho chủ nợ và chủ sở hữu.</p></details>
+          <details><summary>Gordon growth model</summary><p>Mô hình định giá cổ phiếu có cổ tức tăng đều vĩnh viễn: P0 = D1/(k-g).</p></details>
+          <details><summary>Incremental cash flow</summary><p>Dòng tiền thay đổi vì quyết định chấp nhận dự án.</p></details>
+          <details><summary>Intrinsic value - Giá trị nội tại</summary><p>Giá trị ước tính từ dòng tiền kỳ vọng và tỷ suất sinh lời yêu cầu.</p></details>
+          <details><summary>Market capitalization - Vốn hóa</summary><p>Giá thị trường một cổ phiếu nhân số cổ phiếu đang lưu hành.</p></details>
+          <details><summary>Maturity - Đáo hạn</summary><p>Thời điểm trái phiếu hoàn trả mệnh giá.</p></details>
+          <details><summary>NOPAT</summary><p>Lợi nhuận hoạt động sau thuế giả định không có chi phí lãi: EBIT(1-T).</p></details>
+          <details><summary>NOWC</summary><p>Tài sản ngắn hạn hoạt động trừ nợ ngắn hạn không chịu lãi.</p></details>
+          <details><summary>NPV - Giá trị hiện tại thuần</summary><p>Tổng PV dòng tiền dự án gồm cả vốn đầu tư ban đầu. NPV dương cho biết dự án tạo thêm giá trị theo tỷ lệ chiết khấu đã chọn.</p></details>
+          <details><summary>IRR và MIRR</summary><p>IRR là tỷ lệ làm NPV bằng 0. MIRR dùng chi phí tài trợ và tỷ lệ tái đầu tư thực tế hơn, đồng thời giảm vấn đề nhiều IRR.</p></details>
+          <details><summary>Opportunity cost - Chi phí cơ hội</summary><p>Lợi ích của phương án tốt nhất bị từ bỏ.</p></details>
+          <details><summary>Perpetuity - Dòng tiền vĩnh cửu</summary><p>Chuỗi tiền đều kéo dài vô hạn, PV = CF/k.</p></details>
+          <details><summary>Profitability index - PI</summary><p>PV dòng tiền vào chia trị tuyệt đối vốn đầu tư ban đầu. PI lớn hơn 1 tương ứng NPV dương trong trường hợp thông thường.</p></details>
+          <details><summary>Quick ratio - Hệ số thanh toán nhanh</summary><p>Tài sản có tính thanh khoản cao chia nợ ngắn hạn, thường loại hàng tồn kho.</p></details>
+          <details><summary>ROA</summary><p>Lợi nhuận ròng chia tổng tài sản bình quân.</p></details>
+          <details><summary>ROE</summary><p>Lợi nhuận ròng chia vốn chủ sở hữu bình quân.</p></details>
+          <details><summary>Standard deviation và variance</summary><p>Phương sai đo độ phân tán bình phương quanh lợi nhuận kỳ vọng; độ lệch chuẩn là căn phương sai và cùng đơn vị với lợi nhuận.</p></details>
+          <details><summary>Sunk cost - Chi phí chìm</summary><p>Chi phí đã phát sinh và không đổi theo quyết định hiện tại, nên loại khỏi dòng tiền tăng thêm.</p></details>
+          <details><summary>Tax shield - Lá chắn thuế</summary><p>Thuế tiết kiệm nhờ một khoản được khấu trừ như lãi vay hoặc khấu hao.</p></details>
+          <details><summary>WACC</summary><p>Chi phí vốn bình quân gia quyền của nợ sau thuế và vốn chủ sở hữu.</p></details>
+          <details><summary>Working capital - Vốn lưu động</summary><p>Vốn gắn với tài sản và nghĩa vụ ngắn hạn để duy trì hoạt động thường nhật.</p></details>
+          <details><summary>Yield to maturity - YTM</summary><p>Tỷ suất sinh lời nội bộ của trái phiếu nếu mua ở giá hiện tại và giữ đến đáo hạn theo giả định đã cho.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section searchable reveal" id="quiz">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">{ Trắc nghiệm tự chấm }</p>
+          <h2>40 câu phủ đủ 7 chương.</h2>
+          <p>Chọn một đáp án cho mỗi câu rồi bấm chấm. Câu chưa trả lời không được tính đúng.</p>
+        </div>
+        <form id="quiz-form">
+          <div class="quiz-grid">
+            <fieldset class="quiz-item" data-answer="b"><legend>1. Mục tiêu cao nhất của quản trị tài chính?</legend><label><input type="radio" name="q1" value="a">Tăng doanh thu bằng mọi giá</label><label><input type="radio" name="q1" value="b">Tối đa hóa giá trị thị trường vốn chủ sở hữu</label><label><input type="radio" name="q1" value="c">Tối thiểu hóa thuế tuyệt đối</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="c"><legend>2. Khoản nào thuộc quyết định tài trợ?</legend><label><input type="radio" name="q2" value="a">Chọn máy A hay B</label><label><input type="radio" name="q2" value="b">Mức tồn kho an toàn</label><label><input type="radio" name="q2" value="c">Phát hành trái phiếu hay cổ phiếu</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="a"><legend>3. Lá chắn thuế lãi vay bằng?</legend><label><input type="radio" name="q3" value="a">Lãi vay x Thuế suất</label><label><input type="radio" name="q3" value="b">Nợ vay x Thuế suất</label><label><input type="radio" name="q3" value="c">EBIT x Thuế suất</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="c"><legend>4. Cơ chế giảm agency problem hợp lý nhất?</legend><label><input type="radio" name="q4" value="a">Chỉ tăng lương cố định</label><label><input type="radio" name="q4" value="b">Giảm giám sát</label><label><input type="radio" name="q4" value="c">Thù lao dài hạn gắn kết quả và giám sát</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="b"><legend>5. 10 triệu, lãi kép 10%, 2 năm có FV?</legend><label><input type="radio" name="q5" value="a">12,00 triệu</label><label><input type="radio" name="q5" value="b">12,10 triệu</label><label><input type="radio" name="q5" value="c">11,00 triệu</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="a"><legend>6. Niên kim đầu kỳ so với cuối kỳ cùng CF, k, n?</legend><label><input type="radio" name="q6" value="a">PV lớn hơn một hệ số (1+k)</label><label><input type="radio" name="q6" value="b">PV nhỏ hơn</label><label><input type="radio" name="q6" value="c">PV bằng nhau</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="c"><legend>7. APR 12%, ghép tháng thì EAR?</legend><label><input type="radio" name="q7" value="a">Nhỏ hơn 12%</label><label><input type="radio" name="q7" value="b">Bằng 12%</label><label><input type="radio" name="q7" value="c">Lớn hơn 12%</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="b"><legend>8. Khi tỷ lệ chiết khấu tăng, PV của dòng tiền dương?</legend><label><input type="radio" name="q8" value="a">Tăng</label><label><input type="radio" name="q8" value="b">Giảm</label><label><input type="radio" name="q8" value="c">Không đổi</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="a"><legend>9. Coupon rate thấp hơn YTM thì giá trái phiếu?</legend><label><input type="radio" name="q9" value="a">Thấp hơn mệnh giá</label><label><input type="radio" name="q9" value="b">Bằng mệnh giá</label><label><input type="radio" name="q9" value="c">Cao hơn mệnh giá</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="c"><legend>10. Trái phiếu zero coupon trả dòng tiền nào?</legend><label><input type="radio" name="q10" value="a">Coupon hằng năm</label><label><input type="radio" name="q10" value="b">Cổ tức cố định</label><label><input type="radio" name="q10" value="c">Mệnh giá khi đáo hạn</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="b"><legend>11. Gordon yêu cầu điều kiện nào?</legend><label><input type="radio" name="q11" value="a">g &gt; k</label><label><input type="radio" name="q11" value="b">k &gt; g</label><label><input type="radio" name="q11" value="c">k = g</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="a"><legend>12. Giá thị trường lớn hơn giá trị nội tại theo mô hình?</legend><label><input type="radio" name="q12" value="a">Có thể đang định giá cao</label><label><input type="radio" name="q12" value="b">Chắc chắn nên mua</label><label><input type="radio" name="q12" value="c">Không liên quan định giá</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="c"><legend>13. Báo cáo phản ánh tài sản tại một thời điểm?</legend><label><input type="radio" name="q13" value="a">Kết quả kinh doanh</label><label><input type="radio" name="q13" value="b">Lưu chuyển tiền tệ</label><label><input type="radio" name="q13" value="c">Bảng cân đối kế toán</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="a"><legend>14. Quick ratio thường loại khoản nào?</legend><label><input type="radio" name="q14" value="a">Hàng tồn kho</label><label><input type="radio" name="q14" value="b">Tiền</label><label><input type="radio" name="q14" value="c">Phải thu</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="b"><legend>15. Vòng quay tồn kho dùng tử số nào?</legend><label><input type="radio" name="q15" value="a">Doanh thu</label><label><input type="radio" name="q15" value="b">Giá vốn hàng bán</label><label><input type="radio" name="q15" value="c">Lợi nhuận ròng</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="c"><legend>16. DuPont gồm?</legend><label><input type="radio" name="q16" value="a">Current, quick, cash</label><label><input type="radio" name="q16" value="b">ROA, EPS, P/E</label><label><input type="radio" name="q16" value="c">Biên ròng, vòng quay TS, số nhân VCSH</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="a"><legend>17. DSO đo?</legend><label><input type="radio" name="q17" value="a">Số ngày bình quân thu tiền</label><label><input type="radio" name="q17" value="b">Số ngày tồn kho</label><label><input type="radio" name="q17" value="c">Số ngày trả nợ vay</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="b"><legend>18. Chi phí nghiên cứu đã trả trước quyết định là?</legend><label><input type="radio" name="q18" value="a">Chi phí cơ hội</label><label><input type="radio" name="q18" value="b">Chi phí chìm</label><label><input type="radio" name="q18" value="c">VLĐR</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="c"><legend>19. Tăng VLĐR của dự án là?</legend><label><input type="radio" name="q19" value="a">Dòng tiền dương</label><label><input type="radio" name="q19" value="b">Không phải dòng tiền</label><label><input type="radio" name="q19" value="c">Dòng tiền âm</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="a"><legend>20. Vì sao không trừ lãi vay trong FCF dự án khi dùng WACC?</legend><label><input type="radio" name="q20" value="a">Tránh tính chi phí tài trợ hai lần</label><label><input type="radio" name="q20" value="b">Lãi vay không phải tiền</label><label><input type="radio" name="q20" value="c">Lãi vay không được khấu trừ thuế</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="b"><legend>21. Bán tài sản cao hơn giá trị sổ sách thì?</legend><label><input type="radio" name="q21" value="a">Không ảnh hưởng thuế</label><label><input type="radio" name="q21" value="b">Nộp thuế trên chênh lệch</label><label><input type="radio" name="q21" value="c">Nhận lá chắn thuế</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="c"><legend>22. Beta danh mục 50% của 0,7 và 1,3?</legend><label><input type="radio" name="q22" value="a">0,7</label><label><input type="radio" name="q22" value="b">1,3</label><label><input type="radio" name="q22" value="c">1,0</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="a"><legend>23. Đa dạng hóa giảm chủ yếu?</legend><label><input type="radio" name="q23" value="a">Rủi ro riêng</label><label><input type="radio" name="q23" value="b">Rủi ro hệ thống</label><label><input type="radio" name="q23" value="c">Lãi phi rủi ro</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="b"><legend>24. Quy tắc NPV cho dự án độc lập?</legend><label><input type="radio" name="q24" value="a">Chấp nhận nếu NPV &lt; 0</label><label><input type="radio" name="q24" value="b">Chấp nhận nếu NPV &gt; 0</label><label><input type="radio" name="q24" value="c">Chỉ chọn IRR cao nhất</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="c"><legend>25. EVA dương nghĩa là?</legend><label><input type="radio" name="q25" value="a">Không có nợ</label><label><input type="radio" name="q25" value="b">Lợi nhuận kế toán dương</label><label><input type="radio" name="q25" value="c">NOPAT vượt chi phí vốn trên vốn hoạt động</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="b"><legend>26. Ưu điểm quan trọng của công ty cổ phần?</legend><label><input type="radio" name="q26" value="a">Không có chi phí đại diện</label><label><input type="radio" name="q26" value="b">Trách nhiệm hữu hạn và dễ huy động vốn lớn</label><label><input type="radio" name="q26" value="c">Chủ sở hữu chịu trách nhiệm vô hạn</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="c"><legend>27. Khi tính NOWC, khoản nào thường bị loại khỏi nợ hoạt động?</legend><label><input type="radio" name="q27" value="a">Phải trả nhà cung cấp</label><label><input type="radio" name="q27" value="b">Thuế và lương phải trả</label><label><input type="radio" name="q27" value="c">Vay ngân hàng ngắn hạn chịu lãi</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="b"><legend>28. EBIT 3,0; T=40%; khấu hao 1,2; đầu tư ròng 0,6. FCF?</legend><label><input type="radio" name="q28" value="a">1,8</label><label><input type="radio" name="q28" value="b">2,4</label><label><input type="radio" name="q28" value="c">3,0</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="a"><legend>29. LNGL đầu 445, LN ròng 135, LNGL cuối 475. Cổ tức?</legend><label><input type="radio" name="q29" value="a">105</label><label><input type="radio" name="q29" value="b">135</label><label><input type="radio" name="q29" value="c">475</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="c"><legend>30. Giao dịch nào làm tiền tăng ngay?</legend><label><input type="radio" name="q30" value="a">Mua lại cổ phiếu</label><label><input type="radio" name="q30" value="b">Trả cổ tức</label><label><input type="radio" name="q30" value="c">Phát hành cổ phiếu mới</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="b"><legend>31. DSO là?</legend><label><input type="radio" name="q31" value="a">Số ngày tồn kho</label><label><input type="radio" name="q31" value="b">Số ngày bình quân từ bán chịu đến thu tiền</label><label><input type="radio" name="q31" value="c">Số ngày trả nhà cung cấp</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="c"><legend>32. Khi lợi suất hoạt động vượt chi phí nợ, thêm nợ có thể?</legend><label><input type="radio" name="q32" value="a">Luôn làm ROE bằng 0</label><label><input type="radio" name="q32" value="b">Không ảnh hưởng ROE</label><label><input type="radio" name="q32" value="c">Làm ROE tăng nhưng rủi ro cũng tăng</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="a"><legend>33. Chu kỳ chuyển đổi tiền bằng?</legend><label><input type="radio" name="q33" value="a">DIO + DSO - DPO</label><label><input type="radio" name="q33" value="b">DIO - DSO + DPO</label><label><input type="radio" name="q33" value="c">DPO - DIO - DSO</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="c"><legend>34. APR 24%, ghép tháng, EAR gần nhất?</legend><label><input type="radio" name="q34" value="a">24,00%</label><label><input type="radio" name="q34" value="b">25,00%</label><label><input type="radio" name="q34" value="c">26,82%</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="a"><legend>35. rf=5%, km=12%, beta=1,45. Lợi nhuận yêu cầu?</legend><label><input type="radio" name="q35" value="a">15,15%</label><label><input type="radio" name="q35" value="b">12,00%</label><label><input type="radio" name="q35" value="c">10,15%</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="b"><legend>36. Rủi ro nào không loại được chỉ bằng đa dạng hóa cổ phiếu?</legend><label><input type="radio" name="q36" value="a">Rủi ro riêng công ty</label><label><input type="radio" name="q36" value="b">Rủi ro hệ thống</label><label><input type="radio" name="q36" value="c">Rủi ro lỗi sản phẩm riêng</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="c"><legend>37. Kỳ vọng của -10% (p=0,2), 12% (p=0,5), 24% (p=0,3)?</legend><label><input type="radio" name="q37" value="a">8,0%</label><label><input type="radio" name="q37" value="b">10,0%</label><label><input type="radio" name="q37" value="c">11,2%</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="a"><legend>38. Vì sao MIRR thường hữu ích hơn IRR?</legend><label><input type="radio" name="q38" value="a">Giả định tái đầu tư hợp lý hơn và tránh một số vấn đề đa nghiệm</label><label><input type="radio" name="q38" value="b">Không cần chi phí vốn</label><label><input type="radio" name="q38" value="c">Luôn lớn hơn IRR</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="b"><legend>39. Nhược điểm lớn của payback thường?</legend><label><input type="radio" name="q39" value="a">Quá khó tính</label><label><input type="radio" name="q39" value="b">Bỏ TVM và dòng tiền sau hoàn vốn</label><label><input type="radio" name="q39" value="c">Luôn giống NPV</label><p class="feedback"></p></fieldset>
+            <fieldset class="quiz-item" data-answer="c"><legend>40. Dự án mới làm giảm doanh thu sản phẩm cũ gọi là?</legend><label><input type="radio" name="q40" value="a">Chi phí chìm</label><label><input type="radio" name="q40" value="b">Ngoại tác tích cực</label><label><input type="radio" name="q40" value="c">Cannibalization, phải tính vào dòng tiền tăng thêm</label><p class="feedback"></p></fieldset>
+          </div>
+          <div class="quiz-actions"><button type="button" id="grade">Chấm toàn bộ</button><button type="reset" id="reset">Làm lại</button><output id="score" aria-live="polite"></output></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section searchable reveal" id="problems">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">{ Bài toán luyện tập }</p>
+          <h2>20 bài có gợi ý và lời giải.</h2>
+          <p>Hãy tự vẽ dòng thời gian, ghi công thức và kiểm tra đơn vị trước khi mở lời giải.</p>
+        </div>
+        <div class="practice">
+          <article class="problem ch1"><h3>1. Lá chắn thuế</h3><p>Doanh nghiệp vay 4 tỷ, lãi 9%/năm, thuế suất 20%. Tính lá chắn thuế hằng năm.</p><details><summary>Gợi ý</summary><p>Lãi vay được khấu trừ thuế.</p></details><details><summary>Lời giải</summary><p>Lãi = 4 x 9% = 0,36 tỷ. Lá chắn thuế = 0,36 x 20% = <strong>0,072 tỷ = 72 triệu đồng</strong>.</p></details></article>
+          <article class="problem ch1"><h3>2. Vốn hóa thị trường</h3><p>Công ty có 12 triệu cổ phiếu, giá 28.500 đồng/cổ phiếu. Vốn hóa là bao nhiêu?</p><details><summary>Gợi ý</summary><p>Giá mỗi cổ phiếu nhân số cổ phiếu.</p></details><details><summary>Lời giải</summary><p>28.500 x 12.000.000 = <strong>342 tỷ đồng</strong>.</p></details></article>
+          <article class="problem ch4"><h3>3. Giá trị tương lai</h3><p>Gửi 80 triệu, lãi kép 8%/năm trong 4 năm. Tính FV.</p><details><summary>Gợi ý</summary><p>FV = PV(1+k)<sup>n</sup>.</p></details><details><summary>Lời giải</summary><p>FV = 80 x 1,08<sup>4</sup> = <strong>108,839 triệu đồng</strong>.</p></details></article>
+          <article class="problem ch4"><h3>4. Niên kim đầu kỳ</h3><p>Nhận 43.000 vào đầu mỗi năm trong 5 năm, k = 4,5%. Tính PV.</p><details><summary>Gợi ý</summary><p>Tính PVA cuối kỳ rồi nhân (1+k).</p></details><details><summary>Lời giải</summary><p>PV = 43.000 x [1-1,045<sup>-5</sup>]/0,045 x 1,045 = <strong>197.263,61</strong>.</p></details></article>
+          <article class="problem ch4"><h3>5. Khoản trả góp</h3><p>Vay 37.000, lãi 9%/năm, trả 4 khoản bằng nhau cuối năm. Mỗi khoản bao nhiêu?</p><details><summary>Gợi ý</summary><p>PV khoản vay = PMT x PVFA.</p></details><details><summary>Lời giải</summary><p>PMT = 37.000/PVFA(9%,4) = <strong>11.420,74</strong>.</p></details></article>
+          <article class="problem ch3"><h3>6. Trái phiếu zero coupon</h3><p>Mệnh giá 1.000, đáo hạn 5 năm, YTM 7%. Giá hiện tại?</p><details><summary>Gợi ý</summary><p>Chỉ có một dòng tiền mệnh giá ở năm 5.</p></details><details><summary>Lời giải</summary><p>P = 1.000/1,07<sup>5</sup> = <strong>712,99</strong>.</p></details></article>
+          <article class="problem ch3"><h3>7. Cổ phiếu Gordon</h3><p>D0 = 2.500 đồng, g = 6%, k = 13%. Giá trị nội tại?</p><details><summary>Gợi ý</summary><p>Tính D1 trước, không dùng D0 trực tiếp.</p></details><details><summary>Lời giải</summary><p>D1 = 2.650. P0 = 2.650/(0,13-0,06) = <strong>37.857,14 đồng</strong>.</p></details></article>
+          <article class="problem ch3"><h3>8. Thanh khoản và tồn kho</h3><p>Current ratio = 2,3; quick ratio = 1,0; nợ NH = 100 tỷ. Giả sử chênh lệch chỉ do tồn kho, tính tồn kho.</p><details><summary>Gợi ý</summary><p>TSNH = current x nợ NH; tài sản nhanh = quick x nợ NH.</p></details><details><summary>Lời giải</summary><p>TSNH = 230; tài sản nhanh = 100. Tồn kho = 230 - 100 = <strong>130 tỷ</strong>.</p></details></article>
+          <article class="problem ch3"><h3>9. DuPont</h3><p>Biên ròng 6%, vòng quay tài sản 1,4, số nhân VCSH 2,2. Tính ROE.</p><details><summary>Gợi ý</summary><p>Nhân ba thành phần.</p></details><details><summary>Lời giải</summary><p>ROE = 6% x 1,4 x 2,2 = <strong>18,48%</strong>.</p></details></article>
+          <article class="problem ch7"><h3>10. OCF</h3><p>Doanh thu 500; chi phí tiền mặt 310; khấu hao 50; thuế 20%. Tính EBIT và OCF.</p><details><summary>Gợi ý</summary><p>EBIT trừ khấu hao; OCF cộng khấu hao lại sau thuế.</p></details><details><summary>Lời giải</summary><p>EBIT = 500 - 310 - 50 = 140. OCF = 140(1-20%) + 50 = <strong>162</strong>.</p></details></article>
+          <article class="problem ch7"><h3>11. Thanh lý sau thuế</h3><p>Máy bán 90 triệu, giá trị sổ sách 60 triệu, thuế 20%. Dòng tiền thanh lý?</p><details><summary>Gợi ý</summary><p>Nộp thuế trên phần giá bán vượt BV.</p></details><details><summary>Lời giải</summary><p>Thuế = (90-60) x 20% = 6. Dòng tiền = 90 - 6 = <strong>84 triệu</strong>.</p></details></article>
+          <article class="problem ch6"><h3>12. NPV</h3><p>Đầu tư 1.000; thu 350 cuối mỗi năm trong 4 năm; WACC 11%. Tính NPV.</p><details><summary>Gợi ý</summary><p>Dòng vào là niên kim cuối kỳ.</p></details><details><summary>Lời giải</summary><p>NPV = 350 x PVFA(11%,4) - 1.000 = <strong>85,86</strong>. Dự án độc lập nên được chấp nhận nếu dự báo đáng tin.</p></details></article>
+          <article class="problem ch2"><h3>13. NOWC và FCF</h3><p>Tiền cần cho hoạt động 100, phải thu 350, tồn kho 550, phải trả 250, chi phí dồn tích 150. NOWC năm trước là 520. EBIT 300, thuế 20%, khấu hao 50, CapEx 120. Tính NOWC và FCF.</p><details><summary>Gợi ý</summary><p>NOWC = tài sản lưu động hoạt động - nợ lưu động hoạt động; FCF = NOPAT + khấu hao - CapEx - tăng NOWC.</p></details><details><summary>Lời giải</summary><p>NOWC = (100+350+550) - (250+150) = <strong>600</strong>; tăng NOWC = 80. NOPAT = 300(1-20%) = 240. FCF = 240+50-120-80 = <strong>90</strong>.</p></details></article>
+          <article class="problem ch2"><h3>14. Lợi nhuận giữ lại và EVA</h3><p>Lợi nhuận giữ lại đầu kỳ 800, lãi ròng 260, cổ tức 100. Đồng thời NOPAT = 420, vốn đầu tư = 3.000, WACC = 12%. Tính lợi nhuận giữ lại cuối kỳ và EVA.</p><details><summary>Gợi ý</summary><p>RE cuối = RE đầu + NI - cổ tức; EVA = NOPAT - vốn đầu tư x WACC.</p></details><details><summary>Lời giải</summary><p>RE cuối = 800+260-100 = <strong>960</strong>. Chi phí vốn = 3.000 x 12% = 360; EVA = 420-360 = <strong>60</strong>.</p></details></article>
+          <article class="problem ch3"><h3>15. Current ratio và quick ratio</h3><p>TSNH 720, trong đó tiền 80, phải thu 240 và tồn kho 400; nợ ngắn hạn 400. Tính hai tỷ số và nhận xét ngắn.</p><details><summary>Gợi ý</summary><p>Quick assets không gồm tồn kho.</p></details><details><summary>Lời giải</summary><p>Current ratio = 720/400 = <strong>1,8 lần</strong>. Quick ratio = (80+240)/400 = <strong>0,8 lần</strong>. Thanh khoản nhìn ổn nếu tính cả tồn kho nhưng còn phụ thuộc đáng kể vào khả năng bán tồn kho.</p></details></article>
+          <article class="problem ch4"><h3>16. Tìm thời gian đạt mục tiêu</h3><p>100 triệu tăng thành 150 triệu với APR 10%, ghép lãi hàng tháng. Cần bao lâu?</p><details><summary>Gợi ý</summary><p>150 = 100(1+0,10/12)<sup>m</sup>; giải m bằng logarit.</p></details><details><summary>Lời giải</summary><p>m = ln(1,5)/ln(1+0,10/12) = <strong>48,86 tháng</strong>, tương đương khoảng <strong>4,07 năm</strong>.</p></details></article>
+          <article class="problem ch5"><h3>17. CAPM</h3><p>Lãi phi rủi ro 4%, lợi nhuận thị trường 11%, beta cổ phiếu 1,2. Tính lợi nhuận yêu cầu.</p><details><summary>Gợi ý</summary><p>k = rf + beta(km-rf).</p></details><details><summary>Lời giải</summary><p>k = 4% + 1,2(11%-4%) = <strong>12,4%</strong>.</p></details></article>
+          <article class="problem ch5"><h3>18. Danh mục hai tài sản</h3><p>Đầu tư 40% vào A có E(k)=10%, beta=0,8 và 60% vào B có E(k)=16%, beta=1,4. Tính lợi nhuận kỳ vọng và beta danh mục.</p><details><summary>Gợi ý</summary><p>Cả hai đại lượng đều là bình quân gia quyền.</p></details><details><summary>Lời giải</summary><p>E(kp) = 0,4x10% + 0,6x16% = <strong>13,6%</strong>. Beta danh mục = 0,4x0,8 + 0,6x1,4 = <strong>1,16</strong>.</p></details></article>
+          <article class="problem ch6"><h3>19. PI và MIRR</h3><p>Dự án có CF0=-1.000; CF1=600; CF2=700; CF3=800; chi phí vốn 13%. Tính PI và MIRR.</p><details><summary>Gợi ý</summary><p>PI = PV dòng vào/1.000. Với MIRR, dồn các dòng vào đến năm 3 ở 13%, rồi tìm tỷ suất nối 1.000 với giá trị cuối.</p></details><details><summary>Lời giải</summary><p>PV dòng vào = 600/1,13 + 700/1,13<sup>2</sup> + 800/1,13<sup>3</sup> = 1.633,62 nên PI = <strong>1,634</strong>. FV dòng vào tại năm 3 = 600x1,13<sup>2</sup> + 700x1,13 + 800 = 2.357,14; MIRR = (2.357,14/1.000)<sup>1/3</sup>-1 = <strong>33,08%</strong>.</p></details></article>
+          <article class="problem ch7"><h3>20. Dòng tiền dự án đầy đủ</h3><p>Máy mới giá 200, lắp đặt 20, cần NOWC ban đầu 30. Máy cũ bán 25, giá trị sổ sách 15, thuế 20%. OCF mới trước tác động phụ là 80/năm nhưng làm mất 10 dòng tiền sau thuế của sản phẩm cũ. Cuối dự án, máy mới bán 50 khi giá trị sổ sách bằng 0 và thu hồi NOWC. Tính CF0, OCF tăng thêm và dòng tiền năm cuối.</p><details><summary>Gợi ý</summary><p>Tính tiền bán máy cũ sau thuế; cannibalization là dòng tiền giảm; năm cuối cộng thanh lý sau thuế và thu hồi NOWC.</p></details><details><summary>Lời giải</summary><p>Bán máy cũ sau thuế = 25-(25-15)x20% = 23. CF0 = -200-20-30+23 = <strong>-227</strong>. OCF tăng thêm = 80-10 = <strong>70/năm</strong>. Thanh lý máy mới sau thuế = 50-(50-0)x20% = 40; thu hồi NOWC = 30. Dòng tiền năm cuối = 70+40+30 = <strong>140</strong>.</p></details></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section searchable reveal" id="corrections">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">{ Đính chính nguồn }</p>
+          <h2>Những chỗ không nên học thuộc.</h2>
+          <p>Các lỗi dưới đây được phát hiện khi đối chiếu công thức, dữ kiện và đáp án.</p>
+        </div>
+        <div class="correction"><b>Slide Bài 2, ví dụ trả góp:</b> đề ghi thời gian 3 năm nhưng dòng công thức dùng PVFA(10%,5). Nếu thời gian đúng là 3 năm thì phải dùng n=3.</div>
+        <div class="correction"><b>Slide Bài 2, Fisher:</b> ký hiệu diễn đạt chưa chuẩn. Công thức đúng là (1 + lãi danh nghĩa) = (1 + lãi thực)(1 + lạm phát).</div>
+        <div class="correction"><b>Slide Bài 4, biên lợi nhuận hoạt động:</b> mẫu số phải là doanh thu, không phải vốn chủ sở hữu.</div>
+        <div class="correction"><b>Slide Bài 4, DuPont:</b> công thức đúng là LN ròng/Doanh thu x Doanh thu/Tổng tài sản x Tổng tài sản/VCSH.</div>
+        <div class="correction"><b>Slide Bài 4, vòng quay phải trả:</b> dòng "số ngày thu tiền" trong phần phải trả nên là "số ngày trả tiền".</div>
+        <div class="correction"><b>Slide Bài 5, phần tổng kết:</b> chi phí chìm không tính vào dòng tiền dự án; chi phí cơ hội có tính. Chi phí chung chỉ tính phần thực sự tăng thêm do dự án.</div>
+        <div class="correction"><b>test2.html, câu 17:</b> trả phải thu rồi dùng tiền trả nợ làm cả tài sản nhanh và nợ ngắn hạn giảm cùng số tuyệt đối. Quick ratio tăng, giảm hay không đổi còn phụ thuộc tỷ số ban đầu, nên dữ kiện không đủ để chọn "không đổi".</div>
+        <div class="correction"><b>test2.html, câu 23:</b> nhà 100.000, ngân hàng cho vay tối đa 70% thì trần khoản vay là 70.000. Đáp án 66.207,85 không suy ra từ dữ kiện đã nêu.</div>
+        <div class="correction"><b>test2.html, câu 32:</b> NPV của -1.000 và 350 trong 4 năm tại 11% là 85,86. Bảng đáp án ghi 81,56 là sai.</div>
+      </div>
+    </section>
+
+    <section class="section searchable reveal" id="sources">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">{ Nguồn đã tổng hợp }</p>
+          <h2>Phạm vi và cách dùng.</h2>
+          <p>Nội dung chính bám theo tài liệu trong thư mục QTTC. Phần mở rộng được đánh dấu riêng.</p>
+        </div>
+        <ul class="source-list">
+          <li>KET307_Bai1_SV..pptx - Tổng quan quản trị tài chính</li>
+          <li>KET307_Bai2_SV..pptx - Giá trị thời gian của tiền</li>
+          <li>KET307_Bai3_SV..pptx - Định giá tài sản tài chính</li>
+          <li>KET307_Bai4_SV..pptx - Phân tích tài chính doanh nghiệp</li>
+          <li>KET307_Bai5_SV..pptx - Dự toán vốn và dòng tiền dự án</li>
+          <li>FV_PV_Tables Keown.pdf - Bảng FVF, PVF, FVIFA, PVIFA</li>
+          <li>Text_What pay for performance looks like...pdf - Case Michael Eisner</li>
+          <li>/Users/ducna/Downloads/test2.html - Bộ đề tham khảo chương 1-7</li>
+        </ul>
+        <div class="callout"><strong>Chiến lược ôn:</strong> học bản đồ công thức, tự giải 20 bài không mở lời giải, làm 40 câu trắc nghiệm, sau đó quay lại đúng chương có lỗi. Khi thi, luôn vẽ dòng thời gian và ghi rõ đơn vị tỷ lệ mỗi kỳ.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p class="eyebrow">{ Kết thúc một vòng, bắt đầu vòng nhớ lại }</p>
+      <h2>Đừng chỉ đọc.<br>Hãy tự tính.</h2>
+      <a class="pill" href="#top">Về đầu trang</a>
+    </div>
+  </footer>
+
+  <script>
+    const quizItems = [...document.querySelectorAll('.quiz-item')];
+    const score = document.querySelector('#score');
+
+    document.querySelector('#grade').addEventListener('click', () => {
+      let correct = 0;
+      quizItems.forEach((item, index) => {
+        const chosen = item.querySelector('input:checked');
+        const ok = chosen?.value === item.dataset.answer;
+        item.classList.toggle('correct', ok);
+        item.classList.toggle('wrong', !ok);
+        item.querySelector('.feedback').textContent = ok
+          ? 'Đúng.'
+          : `Chưa đúng. Đáp án: ${item.dataset.answer.toUpperCase()}.`;
+        if (ok) correct += 1;
+        if (!chosen) item.querySelector('.feedback').textContent = `Chưa chọn. Đáp án: ${item.dataset.answer.toUpperCase()}.`;
+        item.setAttribute('aria-label', `Câu ${index + 1}: ${ok ? 'đúng' : 'chưa đúng'}`);
+      });
+      score.value = `${correct}/${quizItems.length} câu đúng`;
+      score.textContent = score.value;
+    });
+
+    document.querySelector('#reset').addEventListener('click', () => {
+      requestAnimationFrame(() => {
+        quizItems.forEach(item => {
+          item.classList.remove('correct', 'wrong');
+          item.querySelector('.feedback').textContent = '';
+          item.removeAttribute('aria-label');
+        });
+        score.value = '';
+        score.textContent = '';
+      });
+    });
+
+    const searchable = [...document.querySelectorAll('.searchable')];
+    const search = document.querySelector('#search');
+    const searchStatus = document.querySelector('#search-status');
+    search.addEventListener('input', () => {
+      const query = search.value.trim().toLocaleLowerCase('vi');
+      let matches = 0;
+      searchable.forEach(section => {
+        const hit = !query || section.textContent.toLocaleLowerCase('vi').includes(query);
+        section.classList.toggle('hidden-by-search', !hit);
+        if (hit && query) matches += 1;
+        if (hit && query) section.querySelectorAll('details').forEach(detail => {
+          if (detail.textContent.toLocaleLowerCase('vi').includes(query)) detail.open = true;
+        });
+      });
+      searchStatus.textContent = query ? `${matches} phần có nội dung phù hợp.` : '';
+    });
+
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, {threshold:.04});
+    document.querySelectorAll('.reveal').forEach(section => revealObserver.observe(section));
+
+    const navLinks = [...document.querySelectorAll('.nav a[href^="#"]')];
+    const sectionObserver = new IntersectionObserver(entries => {
+      const current = entries.filter(entry => entry.isIntersecting).sort((a,b) => b.intersectionRatio-a.intersectionRatio)[0];
+      if (!current) return;
+      navLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === `#${current.target.id}`));
+    }, {rootMargin:'-20% 0px -65%',threshold:[0,.2,.6]});
+    document.querySelectorAll('main section[id]').forEach(section => sectionObserver.observe(section));
+
+    console.assert(document.querySelectorAll('.chapter').length === 7, 'Phải có đủ 7 chương.');
+    console.assert(quizItems.length === 40 && quizItems.every(item => item.dataset.answer), 'Ngân hàng trắc nghiệm phải có 40 đáp án.');
+    console.assert(document.querySelectorAll('.problem').length === 20, 'Phải có đủ 20 bài toán.');
+  </script>
+</body>
+</html>
